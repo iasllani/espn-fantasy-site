@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:39:43.634707+00:00",
+  "generatedAt": "2026-11-29T16:38:29.658494+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 12,
   "matchups": [
@@ -176,8 +176,8 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 17.6,
-        "projectedFinal": 103.5,
-        "winProbability": 0.69,
+        "projectedFinal": 91.4,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Tee Higgins",
           "Chase Brown",
@@ -204,7 +204,7 @@
       "away": {
         "score": 72.7,
         "projectedFinal": 84.1,
-        "winProbability": 0.31,
+        "winProbability": 0.41,
         "yetToPlay": [
           "Drake London",
           "Parker Washington"

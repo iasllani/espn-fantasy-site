@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:30:34.324328+00:00",
+  "generatedAt": "2026-11-29T13:39:43.634707+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 12,
   "matchups": [
@@ -8,15 +8,15 @@
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 28.4,
-        "projectedFinal": 99.7,
-        "winProbability": 0.44,
+        "projectedFinal": 98.3,
+        "winProbability": 0.43,
         "yetToPlay": [
           "Christian McCaffrey",
           "Garrett Wilson",
-          "Jadarian Price",
           "Jayden Daniels",
           "Jaguars D/ST",
-          "Chig Okonkwo"
+          "Chig Okonkwo",
+          "Harrison Wallace III"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -34,8 +34,8 @@
       },
       "away": {
         "score": 51.6,
-        "projectedFinal": 106.4,
-        "winProbability": 0.56,
+        "projectedFinal": 106.1,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Ashton Jeanty",
           "Harold Fannin Jr.",
@@ -66,7 +66,7 @@
       "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
       "home": {
         "score": 35.9,
-        "projectedFinal": 96.5,
+        "projectedFinal": 96.2,
         "winProbability": 0.5,
         "yetToPlay": [
           "Zay Flowers",
@@ -120,7 +120,7 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 55.9,
-        "projectedFinal": 104.5,
+        "projectedFinal": 104.6,
         "winProbability": 0.7,
         "yetToPlay": [
           "Derrick Henry",
@@ -144,7 +144,7 @@
       },
       "away": {
         "score": 23.9,
-        "projectedFinal": 85.1,
+        "projectedFinal": 84.4,
         "winProbability": 0.3,
         "yetToPlay": [
           "Bijan Robinson",
@@ -176,8 +176,8 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 17.6,
-        "projectedFinal": 104.3,
-        "winProbability": 0.7,
+        "projectedFinal": 103.5,
+        "winProbability": 0.69,
         "yetToPlay": [
           "Tee Higgins",
           "Chase Brown",
@@ -204,7 +204,7 @@
       "away": {
         "score": 72.7,
         "projectedFinal": 84.1,
-        "winProbability": 0.3,
+        "winProbability": 0.31,
         "yetToPlay": [
           "Drake London",
           "Parker Washington"
@@ -231,8 +231,8 @@
       "awayOwner": "Veton Gjonbalaj",
       "home": {
         "score": 16.7,
-        "projectedFinal": 93.1,
-        "winProbability": 0.36,
+        "projectedFinal": 92.6,
+        "winProbability": 0.37,
         "yetToPlay": [
           "Jonathan Taylor",
           "Trey McBride",
@@ -263,8 +263,8 @@
       },
       "away": {
         "score": 8.0,
-        "projectedFinal": 114.5,
-        "winProbability": 0.64,
+        "projectedFinal": 112.9,
+        "winProbability": 0.63,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Malik Nabers",
@@ -297,14 +297,14 @@
       "awayOwner": "Ben Vucetaj",
       "home": {
         "score": 118.0,
-        "projectedFinal": 179.1,
-        "winProbability": 0.89,
+        "projectedFinal": 178.8,
+        "winProbability": 0.9,
         "yetToPlay": [
           "Brock Bowers",
           "Breece Hall",
           "Jordyn Tyson",
-          "Deebo Samuel Sr.",
-          "Deshaun Watson"
+          "Deshaun Watson",
+          "Josh Cameron"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -322,8 +322,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 110.4,
-        "winProbability": 0.11,
+        "projectedFinal": 108.2,
+        "winProbability": 0.1,
         "yetToPlay": [
           "Ladd McConkey",
           "Joe Burrow",

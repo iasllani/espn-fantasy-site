@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:15:16.312073+00:00",
+  "generatedAt": "2026-12-03T04:06:40.721954+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "Rob Ricigliano",
       "home": {
         "score": 0.0,
-        "projectedFinal": 91.4,
-        "winProbability": 0.44,
+        "projectedFinal": 93.6,
+        "winProbability": 0.47,
         "yetToPlay": [
           "George Kittle",
-          "Rams D/ST",
           "Patrick Mahomes",
           "Cam Skattebo",
           "Jaylen Waddle",
           "Tyler Allgeier",
           "Tetairoa McMillan",
           "Rhamondre Stevenson",
-          "Konata Mumpfield"
+          "Konata Mumpfield",
+          "Bengals D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -27,18 +27,18 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 102.0,
-        "winProbability": 0.56,
+        "projectedFinal": 97.8,
+        "winProbability": 0.53,
         "yetToPlay": [
           "Christian McCaffrey",
           "Rashee Rice",
           "Jadarian Price",
-          "Jameson Williams",
           "Jayden Daniels",
           "Texans D/ST",
           "Kyren Williams",
           "Chig Okonkwo",
-          "Harrison Wallace III"
+          "Harrison Wallace III",
+          "Jordyn Tyson"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -52,18 +52,18 @@
       "awayOwner": "Rinor Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 73.7,
-        "winProbability": 0.3,
+        "projectedFinal": 63.4,
+        "winProbability": 0.23,
         "yetToPlay": [
           "Amon-Ra St. Brown",
-          "Ashton Jeanty",
           "DeVonta Smith",
+          "Bhayshul Tuten",
           "Harold Fannin Jr.",
+          "Denzel Boston",
           "Bears D/ST",
           "Kenny Gainwell",
-          "J.J. McCarthy",
           "DeMario Douglas",
-          "Jerry Jeudy"
+          "Joe Milton III"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -71,8 +71,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 104.7,
-        "winProbability": 0.7,
+        "projectedFinal": 103.8,
+        "winProbability": 0.77,
         "yetToPlay": [
           "DJ Moore",
           "DK Metcalf",
@@ -96,18 +96,18 @@
       "awayOwner": "Flamur Muriqi",
       "home": {
         "score": 0.0,
-        "projectedFinal": 98.0,
-        "winProbability": 0.57,
+        "projectedFinal": 101.4,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Omarion Hampton",
           "Kenneth Walker III",
-          "Caleb Williams",
           "Luther Burden III",
           "Ollie Gordon II",
           "Khalil Shakir",
           "Bills D/ST",
           "Travis Kelce",
-          "Ted Hurst III"
+          "Sam Darnold",
+          "Chimere Dike"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -115,8 +115,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 87.1,
-        "winProbability": 0.43,
+        "projectedFinal": 87.0,
+        "winProbability": 0.41,
         "yetToPlay": [
           "CeeDee Lamb",
           "Saquon Barkley",
@@ -140,8 +140,8 @@
       "awayOwner": "Arben Sinanaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 109.9,
-        "winProbability": 0.46,
+        "projectedFinal": 109.1,
+        "winProbability": 0.45,
         "yetToPlay": [
           "Bijan Robinson",
           "George Pickens",
@@ -151,7 +151,7 @@
           "Chris Olave",
           "Jonah Coleman",
           "Buccaneers D/ST",
-          "Brenton Strange"
+          "Greg Dulcich"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -159,8 +159,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 116.6,
-        "winProbability": 0.54,
+        "projectedFinal": 119.1,
+        "winProbability": 0.55,
         "yetToPlay": [
           "Trey McBride",
           "Jaylen Warren",
@@ -168,9 +168,9 @@
           "Jaxon Smith-Njigba",
           "Blake Corum",
           "Jakobi Meyers",
-          "Chiefs D/ST",
           "Jordan Love",
-          "Mack Hollins"
+          "Mack Hollins",
+          "Eagles D/ST"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -184,18 +184,17 @@
       "awayOwner": "Nori Kastrati",
       "home": {
         "score": 0.0,
-        "projectedFinal": 83.6,
-        "winProbability": 0.34,
+        "projectedFinal": 88.8,
+        "winProbability": 0.37,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
           "D'Andre Swift",
-          "Colston Loveland",
           "Rome Odunze",
           "Josh Downs",
           "Bo Nix",
           "Packers D/ST",
-          "Tai Felton"
+          "AJ Barner"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -203,8 +202,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 109.8,
-        "winProbability": 0.66,
+        "projectedFinal": 110.8,
+        "winProbability": 0.63,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Christian Watson",
@@ -213,8 +212,8 @@
           "Deebo Samuel Sr.",
           "Steelers D/ST",
           "Jared Goff",
-          "Mike Gesicki",
-          "Josh Cameron"
+          "Josh Cameron",
+          "Kyle Pitts Sr."
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -247,7 +246,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 89.1,
+        "projectedFinal": 90.0,
         "winProbability": 0.35,
         "yetToPlay": [
           "Ladd McConkey",

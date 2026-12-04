@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:26:39.145470+00:00",
+  "generatedAt": "2026-12-04T16:33:28.182301+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 20.0,
         "projectedFinal": 81.9,
-        "winProbability": 0.42,
+        "winProbability": 0.43,
         "yetToPlay": [
           "George Kittle",
           "Jaylen Waddle",
@@ -34,17 +34,17 @@
       },
       "away": {
         "score": 7.2,
-        "projectedFinal": 91.5,
-        "winProbability": 0.58,
+        "projectedFinal": 90.0,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Christian McCaffrey",
-          "Jadarian Price",
           "Kyle Monangai",
           "Jayden Daniels",
           "Texans D/ST",
           "Chig Okonkwo",
           "Jordyn Tyson",
-          "Simi Fehoko"
+          "Simi Fehoko",
+          "Ameer Abdullah"
         ],
         "worstMistake": null,
         "bestStarter": {

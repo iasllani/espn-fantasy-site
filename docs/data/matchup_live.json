@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:33:28.182301+00:00",
+  "generatedAt": "2026-12-05T13:36:50.415704+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "Rob Ricigliano",
       "home": {
         "score": 20.0,
-        "projectedFinal": 81.9,
-        "winProbability": 0.43,
+        "projectedFinal": 82.1,
+        "winProbability": 0.42,
         "yetToPlay": [
           "George Kittle",
           "Jaylen Waddle",
@@ -34,15 +34,15 @@
       },
       "away": {
         "score": 7.2,
-        "projectedFinal": 90.0,
-        "winProbability": 0.57,
+        "projectedFinal": 91.9,
+        "winProbability": 0.58,
         "yetToPlay": [
           "Christian McCaffrey",
           "Kyle Monangai",
           "Jayden Daniels",
           "Texans D/ST",
           "Chig Okonkwo",
-          "Jordyn Tyson",
+          "Tank Dell",
           "Simi Fehoko",
           "Ameer Abdullah"
         ],
@@ -68,18 +68,18 @@
       "awayOwner": "Rinor Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 63.4,
-        "winProbability": 0.23,
+        "projectedFinal": 77.2,
+        "winProbability": 0.33,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "DeVonta Smith",
-          "Bhayshul Tuten",
+          "Rico Dowdle",
           "Harold Fannin Jr.",
           "Denzel Boston",
           "Bears D/ST",
-          "Kenny Gainwell",
           "DeMario Douglas",
-          "Joe Milton III"
+          "Joe Milton III",
+          "Sean Tucker"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -87,8 +87,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 103.7,
-        "winProbability": 0.77,
+        "projectedFinal": 103.1,
+        "winProbability": 0.67,
         "yetToPlay": [
           "DJ Moore",
           "DK Metcalf",
@@ -112,8 +112,8 @@
       "awayOwner": "Flamur Muriqi",
       "home": {
         "score": 22.4,
-        "projectedFinal": 98.4,
-        "winProbability": 0.56,
+        "projectedFinal": 98.1,
+        "winProbability": 0.47,
         "yetToPlay": [
           "Omarion Hampton",
           "Luther Burden III",
@@ -121,7 +121,7 @@
           "Khalil Shakir",
           "Bills D/ST",
           "Sam Darnold",
-          "Chimere Dike"
+          "Elic Ayomanor"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -139,8 +139,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 90.6,
-        "winProbability": 0.44,
+        "projectedFinal": 102.6,
+        "winProbability": 0.53,
         "yetToPlay": [
           "CeeDee Lamb",
           "Saquon Barkley",
@@ -164,7 +164,7 @@
       "awayOwner": "Arben Sinanaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 110.6,
+        "projectedFinal": 110.7,
         "winProbability": 0.47,
         "yetToPlay": [
           "Bijan Robinson",
@@ -183,7 +183,7 @@
       },
       "away": {
         "score": 12.0,
-        "projectedFinal": 116.8,
+        "projectedFinal": 116.7,
         "winProbability": 0.53,
         "yetToPlay": [
           "Trey McBride",
@@ -218,7 +218,7 @@
       "home": {
         "score": 12.6,
         "projectedFinal": 107.8,
-        "winProbability": 0.47,
+        "winProbability": 0.48,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -245,13 +245,13 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 112.8,
-        "winProbability": 0.53,
+        "projectedFinal": 111.8,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Christian Watson",
           "Javonte Williams",
-          "Deebo Samuel Sr.",
+          "Jordan Addison",
           "Steelers D/ST",
           "Jared Goff",
           "Josh Cameron",
@@ -270,8 +270,8 @@
       "awayOwner": "Ben Vucetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 116.4,
-        "winProbability": 0.65,
+        "projectedFinal": 103.7,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Malik Nabers",
           "Mike Evans",
@@ -289,8 +289,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 90.0,
-        "winProbability": 0.35,
+        "projectedFinal": 89.7,
+        "winProbability": 0.41,
         "yetToPlay": [
           "Ladd McConkey",
           "Joe Burrow",

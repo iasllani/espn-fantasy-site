@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:36:50.415704+00:00",
+  "generatedAt": "2026-12-05T16:42:54.506355+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 20.0,
         "projectedFinal": 82.1,
-        "winProbability": 0.42,
+        "winProbability": 0.43,
         "yetToPlay": [
           "George Kittle",
           "Jaylen Waddle",
@@ -34,8 +34,8 @@
       },
       "away": {
         "score": 7.2,
-        "projectedFinal": 91.9,
-        "winProbability": 0.58,
+        "projectedFinal": 90.4,
+        "winProbability": 0.57,
         "yetToPlay": [
           "Christian McCaffrey",
           "Kyle Monangai",
@@ -68,7 +68,7 @@
       "awayOwner": "Rinor Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 77.2,
+        "projectedFinal": 76.7,
         "winProbability": 0.33,
         "yetToPlay": [
           "Amon-Ra St. Brown",
@@ -87,7 +87,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 103.1,
+        "projectedFinal": 103.0,
         "winProbability": 0.67,
         "yetToPlay": [
           "DJ Moore",
@@ -112,7 +112,7 @@
       "awayOwner": "Flamur Muriqi",
       "home": {
         "score": 22.4,
-        "projectedFinal": 98.1,
+        "projectedFinal": 97.8,
         "winProbability": 0.47,
         "yetToPlay": [
           "Omarion Hampton",
@@ -139,7 +139,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 102.6,
+        "projectedFinal": 101.9,
         "winProbability": 0.53,
         "yetToPlay": [
           "CeeDee Lamb",
@@ -164,8 +164,8 @@
       "awayOwner": "Arben Sinanaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 110.7,
-        "winProbability": 0.47,
+        "projectedFinal": 110.2,
+        "winProbability": 0.46,
         "yetToPlay": [
           "Bijan Robinson",
           "George Pickens",
@@ -184,7 +184,7 @@
       "away": {
         "score": 12.0,
         "projectedFinal": 116.7,
-        "winProbability": 0.53,
+        "winProbability": 0.54,
         "yetToPlay": [
           "Trey McBride",
           "Jaylen Warren",
@@ -217,7 +217,7 @@
       "awayOwner": "Nori Kastrati",
       "home": {
         "score": 12.6,
-        "projectedFinal": 107.8,
+        "projectedFinal": 107.7,
         "winProbability": 0.48,
         "yetToPlay": [
           "James Cook III",
@@ -245,7 +245,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 111.8,
+        "projectedFinal": 111.7,
         "winProbability": 0.52,
         "yetToPlay": [
           "Jahmyr Gibbs",
@@ -270,8 +270,8 @@
       "awayOwner": "Ben Vucetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 103.7,
-        "winProbability": 0.59,
+        "projectedFinal": 103.4,
+        "winProbability": 0.6,
         "yetToPlay": [
           "Malik Nabers",
           "Mike Evans",
@@ -289,8 +289,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 89.7,
-        "winProbability": 0.41,
+        "projectedFinal": 87.6,
+        "winProbability": 0.4,
         "yetToPlay": [
           "Ladd McConkey",
           "Joe Burrow",

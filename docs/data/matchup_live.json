@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:48:56.940416+00:00",
+  "generatedAt": "2026-12-06T16:43:39.973452+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -112,8 +112,8 @@
       "awayOwner": "Flamur Muriqi",
       "home": {
         "score": 22.4,
-        "projectedFinal": 97.1,
-        "winProbability": 0.48,
+        "projectedFinal": 98.0,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Omarion Hampton",
           "Luther Burden III",
@@ -121,7 +121,7 @@
           "Khalil Shakir",
           "Bills D/ST",
           "Sam Darnold",
-          "Elic Ayomanor"
+          "Keenan Allen"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -139,8 +139,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 100.6,
-        "winProbability": 0.52,
+        "projectedFinal": 89.9,
+        "winProbability": 0.44,
         "yetToPlay": [
           "CeeDee Lamb",
           "Saquon Barkley",

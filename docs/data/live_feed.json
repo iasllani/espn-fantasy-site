@@ -1,25 +1,97 @@
 {
-  "generatedAt": "2026-12-04T05:26:36.622378+00:00",
+  "generatedAt": "2026-12-07T15:56:26.063912+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "events": [
     {
+      "type": "benched",
+      "owner": "Nori Kastrati",
+      "player": "Cam Ward",
+      "position": "QB",
+      "actual": 26.1,
+      "projected": 14.92899998,
+      "line": "Nori Kastrati benched Cam Ward, who scored 26.1 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Veton Gjonbalaj",
+      "player": "Ja'Marr Chase",
+      "position": "WR",
+      "actual": 23.2,
+      "projected": 16.95658565,
+      "line": "Veton Gjonbalaj benched Ja'Marr Chase, who scored 23.2 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Flamur Muriqi",
+      "player": "Pat Bryant",
+      "position": "WR",
+      "actual": 27.5,
+      "projected": 5.4633602,
+      "line": "Pat Bryant crushed his projection: 27.5 actual vs 5.5 projected, playing for Flamur Muriqi."
+    },
+    {
+      "type": "benched",
+      "owner": "Veton Gjonbalaj",
+      "player": "Kirk Cousins",
+      "position": "QB",
+      "actual": 21.68,
+      "projected": 15.38138076,
+      "line": "Veton Gjonbalaj benched Kirk Cousins, who scored 21.7 anyway."
+    },
+    {
       "type": "under",
-      "owner": "Adam Vilajeti",
-      "player": "Kyren Williams",
-      "position": "RB",
-      "actual": 2.0,
-      "projected": 14.20359571,
-      "line": "Kyren Williams bombed his projection: 2.0 actual vs 14.2 projected, playing for Adam Vilajeti."
+      "owner": "Rob Ricigliano",
+      "player": "Jayden Daniels",
+      "position": "QB",
+      "actual": 0.4,
+      "projected": 21.63491546,
+      "line": "Jayden Daniels bombed his projection: 0.4 actual vs 21.6 projected, playing for Rob Ricigliano."
+    },
+    {
+      "type": "benched",
+      "owner": "Jetmir Asllani / Peter Mardjonovic",
+      "player": "Caleb Williams",
+      "position": "QB",
+      "actual": 21.16,
+      "projected": 14.3553939,
+      "line": "Jetmir Asllani / Peter Mardjonovic benched Caleb Williams, who scored 21.2 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Ben Vucetaj",
+      "player": "Justin Jefferson",
+      "position": "WR",
+      "actual": 34.4,
+      "projected": 14.94226591,
+      "line": "Justin Jefferson crushed his projection: 34.4 actual vs 14.9 projected, playing for Ben Vucetaj."
     },
     {
       "type": "over",
       "owner": "Faton Muriqi",
-      "player": "Josh Downs",
+      "player": "Rome Odunze",
       "position": "WR",
-      "actual": 12.6,
-      "projected": 5.76633421,
-      "line": "Josh Downs crushed his projection: 12.6 actual vs 5.8 projected, playing for Faton Muriqi."
+      "actual": 27.4,
+      "projected": 9.28806515,
+      "line": "Rome Odunze crushed his projection: 27.4 actual vs 9.3 projected, playing for Faton Muriqi."
+    },
+    {
+      "type": "over",
+      "owner": "Ilir Asllani",
+      "player": "Carnell Tate",
+      "position": "WR",
+      "actual": 27.7,
+      "projected": 10.22383421,
+      "line": "Carnell Tate crushed his projection: 27.7 actual vs 10.2 projected, playing for Ilir Asllani."
+    },
+    {
+      "type": "benched",
+      "owner": "Ben Vucetaj",
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "actual": 14.2,
+      "projected": 8.80988536,
+      "line": "Ben Vucetaj benched Ladd McConkey, who scored 14.2 anyway."
     }
   ]
 }

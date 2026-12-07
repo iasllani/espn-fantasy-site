@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:56:27.985903+00:00",
+  "generatedAt": "2026-12-07T21:14:18.122814+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 13,
   "matchups": [
@@ -121,8 +121,8 @@
       "homeOwner": "Jetmir Asllani / Peter Mardjonovic",
       "awayOwner": "Flamur Muriqi",
       "home": {
-        "score": 78.8,
-        "projectedFinal": 96.7,
+        "score": 79.8,
+        "projectedFinal": 97.7,
         "winProbability": 0.01,
         "yetToPlay": [
           "Sam Darnold"
@@ -169,7 +169,7 @@
         }
       },
       "familyName": null,
-      "analysis": "Flamur Muriqi leads Jetmir Asllani / Peter Mardjonovic by 26.8."
+      "analysis": "Flamur Muriqi leads Jetmir Asllani / Peter Mardjonovic by 25.8."
     },
     {
       "homeOwner": "Ilir Asllani",

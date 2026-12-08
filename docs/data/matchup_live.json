@@ -1,341 +1,271 @@
 {
-  "generatedAt": "2026-12-07T21:14:18.122814+00:00",
+  "generatedAt": "2026-12-08T15:46:12.245548+00:00",
   "seasonId": 2026,
-  "matchupPeriodId": 13,
+  "matchupPeriodId": 14,
   "matchups": [
     {
-      "homeOwner": "Adam Vilajeti",
-      "awayOwner": "Rob Ricigliano",
-      "home": {
-        "score": 99.2,
-        "projectedFinal": 99.2,
-        "winProbability": 1.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Devin Singletary",
-          "benchedPoints": 10.2,
-          "started": "Kyren Williams",
-          "startedPoints": 2.0,
-          "margin": 8.2
-        },
-        "bestStarter": {
-          "name": "Tyler Allgeier",
-          "actual": 21.3,
-          "projected": 11.7,
-          "delta": 9.6
-        },
-        "worstStarter": {
-          "name": "Kyren Williams",
-          "actual": 2.0,
-          "projected": 14.2,
-          "delta": -12.2
-        }
-      },
-      "away": {
-        "score": 56.9,
-        "projectedFinal": 56.9,
-        "winProbability": 0.0,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Jordyn Tyson",
-          "benchedPoints": 4.8,
-          "started": "Simi Fehoko",
-          "startedPoints": 1.1,
-          "margin": 3.7
-        },
-        "bestStarter": {
-          "name": "Christian McCaffrey",
-          "actual": 22.3,
-          "projected": 18.0,
-          "delta": 4.3
-        },
-        "worstStarter": {
-          "name": "Jayden Daniels",
-          "actual": 0.4,
-          "projected": 21.6,
-          "delta": -21.2
-        }
-      },
-      "familyName": null,
-      "analysis": "Adam Vilajeti leads Rob Ricigliano by 42.3."
-    },
-    {
-      "homeOwner": "Rilind Ahmetaj",
+      "homeOwner": "Rob Ricigliano",
       "awayOwner": "Rinor Ahmetaj",
       "home": {
-        "score": 68.8,
-        "projectedFinal": 68.8,
-        "winProbability": 0.01,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Jerry Jeudy",
-          "benchedPoints": 8.2,
-          "started": "Denzel Boston",
-          "startedPoints": 2.4,
-          "margin": 5.8
-        },
-        "bestStarter": {
-          "name": "Bears D/ST",
-          "actual": 15.0,
-          "projected": 3.5,
-          "delta": 11.5
-        },
-        "worstStarter": {
-          "name": "Rico Dowdle",
-          "actual": -0.2,
-          "projected": 6.9,
-          "delta": -7.1
-        }
-      },
-      "away": {
-        "score": 80.9,
-        "projectedFinal": 98.2,
-        "winProbability": 0.99,
+        "score": 0.0,
+        "projectedFinal": 71.0,
+        "winProbability": 0.35,
         "yetToPlay": [
-          "Dak Prescott"
-        ],
-        "worstMistake": {
-          "benched": "Devaughn Vele",
-          "benchedPoints": 10.5,
-          "started": "Brian Thomas Jr.",
-          "startedPoints": 0.0,
-          "margin": 10.5
-        },
-        "bestStarter": {
-          "name": "Matthew Golden",
-          "actual": 22.6,
-          "projected": 13.5,
-          "delta": 9.1
-        },
-        "worstStarter": {
-          "name": "Brian Thomas Jr.",
-          "actual": 0.0,
-          "projected": 6.3,
-          "delta": -6.3
-        }
-      },
-      "familyName": "Ahmetaj",
-      "analysis": "Rinor Ahmetaj leads Rilind Ahmetaj by 12.1."
-    },
-    {
-      "homeOwner": "Jetmir Asllani / Peter Mardjonovic",
-      "awayOwner": "Flamur Muriqi",
-      "home": {
-        "score": 79.8,
-        "projectedFinal": 97.7,
-        "winProbability": 0.01,
-        "yetToPlay": [
-          "Sam Darnold"
-        ],
-        "worstMistake": {
-          "benched": "Elic Ayomanor",
-          "benchedPoints": 9.4,
-          "started": "Omarion Hampton",
-          "startedPoints": 4.9,
-          "margin": 4.5
-        },
-        "bestStarter": {
-          "name": "Keenan Allen",
-          "actual": 19.4,
-          "projected": 7.9,
-          "delta": 11.5
-        },
-        "worstStarter": {
-          "name": "Omarion Hampton",
-          "actual": 4.9,
-          "projected": 13.1,
-          "delta": -8.2
-        }
-      },
-      "away": {
-        "score": 105.6,
-        "projectedFinal": 122.3,
-        "winProbability": 0.99,
-        "yetToPlay": [
-          "CeeDee Lamb"
+          "Christian McCaffrey",
+          "Rashee Rice",
+          "Kyle Monangai",
+          "Jayden Daniels",
+          "Texans D/ST",
+          "Chig Okonkwo",
+          "Tank Dell",
+          "Simi Fehoko",
+          "Ameer Abdullah"
         ],
         "worstMistake": null,
-        "bestStarter": {
-          "name": "Pat Bryant",
-          "actual": 27.5,
-          "projected": 5.5,
-          "delta": 22.0
-        },
-        "worstStarter": {
-          "name": "Trevor Lawrence",
-          "actual": 10.6,
-          "projected": 17.2,
-          "delta": -6.6
-        }
-      },
-      "familyName": null,
-      "analysis": "Flamur Muriqi leads Jetmir Asllani / Peter Mardjonovic by 25.8."
-    },
-    {
-      "homeOwner": "Ilir Asllani",
-      "awayOwner": "Arben Sinanaj",
-      "home": {
-        "score": 94.3,
-        "projectedFinal": 106.5,
-        "winProbability": 0.13,
-        "yetToPlay": [
-          "George Pickens"
-        ],
-        "worstMistake": {
-          "benched": "Dalton Kincaid",
-          "benchedPoints": 12.1,
-          "started": "Jalen Coker",
-          "startedPoints": 1.5,
-          "margin": 10.6
-        },
-        "bestStarter": {
-          "name": "Carnell Tate",
-          "actual": 27.7,
-          "projected": 10.2,
-          "delta": 17.5
-        },
-        "worstStarter": {
-          "name": "Chris Olave",
-          "actual": 1.4,
-          "projected": 11.1,
-          "delta": -9.7
-        }
+        "bestStarter": null,
+        "worstStarter": null
       },
       "away": {
-        "score": 96.6,
-        "projectedFinal": 117.5,
-        "winProbability": 0.87,
+        "score": 0.0,
+        "projectedFinal": 93.2,
+        "winProbability": 0.65,
         "yetToPlay": [
-          "Jaxon Smith-Njigba"
+          "Derrick Henry",
+          "DJ Moore",
+          "DK Metcalf",
+          "Sam LaPorta",
+          "Dak Prescott",
+          "Matthew Golden",
+          "Aaron Jones Sr.",
+          "Bucky Irving",
+          "Vikings D/ST"
         ],
         "worstMistake": null,
-        "bestStarter": {
-          "name": "Jordan Love",
-          "actual": 23.8,
-          "projected": 16.5,
-          "delta": 7.3
-        },
-        "worstStarter": {
-          "name": "Chuba Hubbard",
-          "actual": 11.2,
-          "projected": 17.7,
-          "delta": -6.5
-        }
+        "bestStarter": null,
+        "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Arben Sinanaj leads Ilir Asllani by 2.3."
+      "analysis": "Rob Ricigliano leads Rinor Ahmetaj by 0.0."
     },
     {
-      "homeOwner": "Faton Muriqi",
-      "awayOwner": "Nori Kastrati",
+      "homeOwner": "Flamur Muriqi",
+      "awayOwner": "Adam Vilajeti",
       "home": {
-        "score": 110.7,
-        "projectedFinal": 118.7,
-        "winProbability": 0.99,
+        "score": 0.0,
+        "projectedFinal": 78.0,
+        "winProbability": 0.38,
         "yetToPlay": [
-          "AJ Barner"
+          "CeeDee Lamb",
+          "Saquon Barkley",
+          "Emeka Egbuka",
+          "Chase Brown",
+          "Jordan Mason",
+          "Isaiah Likely",
+          "Trevor Lawrence",
+          "Patriots D/ST",
+          "Pat Bryant"
         ],
         "worstMistake": null,
-        "bestStarter": {
-          "name": "Rome Odunze",
-          "actual": 27.4,
-          "projected": 9.3,
-          "delta": 18.1
-        },
-        "worstStarter": {
-          "name": "Chris Rodriguez Jr.",
-          "actual": 2.7,
-          "projected": 12.1,
-          "delta": -9.4
-        }
+        "bestStarter": null,
+        "worstStarter": null
       },
       "away": {
-        "score": 78.0,
-        "projectedFinal": 91.7,
-        "winProbability": 0.01,
+        "score": 0.0,
+        "projectedFinal": 96.2,
+        "winProbability": 0.62,
         "yetToPlay": [
-          "Javonte Williams"
+          "Zay Flowers",
+          "George Kittle",
+          "Rams D/ST",
+          "Patrick Mahomes",
+          "Dylan Sampson",
+          "Jaylen Waddle",
+          "Tetairoa McMillan",
+          "Rhamondre Stevenson",
+          "Kyren Williams"
         ],
-        "worstMistake": {
-          "benched": "Cam Ward",
-          "benchedPoints": 26.1,
-          "started": "Jared Goff",
-          "startedPoints": 15.3,
-          "margin": 10.8
-        },
-        "bestStarter": {
-          "name": "Christian Watson",
-          "actual": 18.3,
-          "projected": 12.1,
-          "delta": 6.2
-        },
-        "worstStarter": {
-          "name": "Jameson Williams",
-          "actual": 2.9,
-          "projected": 10.8,
-          "delta": -7.9
-        }
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Faton Muriqi leads Nori Kastrati by 32.7."
+      "analysis": "Flamur Muriqi leads Adam Vilajeti by 0.0."
+    },
+    {
+      "homeOwner": "Arben Sinanaj",
+      "awayOwner": "Rilind Ahmetaj",
+      "home": {
+        "score": 0.0,
+        "projectedFinal": 102.3,
+        "winProbability": 0.59,
+        "yetToPlay": [
+          "Trey McBride",
+          "Jaylen Warren",
+          "Chuba Hubbard",
+          "Jaxon Smith-Njigba",
+          "Blake Corum",
+          "Jakobi Meyers",
+          "Jordan Love",
+          "Mack Hollins",
+          "Eagles D/ST"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "away": {
+        "score": 0.0,
+        "projectedFinal": 88.3,
+        "winProbability": 0.41,
+        "yetToPlay": [
+          "Amon-Ra St. Brown",
+          "DeVonta Smith",
+          "Rico Dowdle",
+          "Harold Fannin Jr.",
+          "Denzel Boston",
+          "Bears D/ST",
+          "DeMario Douglas",
+          "Joe Milton III",
+          "Sean Tucker"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "familyName": null,
+      "analysis": "Arben Sinanaj leads Rilind Ahmetaj by 0.0."
+    },
+    {
+      "homeOwner": "Nori Kastrati",
+      "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
+      "home": {
+        "score": 0.0,
+        "projectedFinal": 121.4,
+        "winProbability": 0.58,
+        "yetToPlay": [
+          "Jahmyr Gibbs",
+          "Brock Bowers",
+          "Breece Hall",
+          "Christian Watson",
+          "Jordan Addison",
+          "Deebo Samuel Sr.",
+          "Jared Goff",
+          "Jameson Williams",
+          "Jaguars D/ST"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "away": {
+        "score": 0.0,
+        "projectedFinal": 107.0,
+        "winProbability": 0.42,
+        "yetToPlay": [
+          "Omarion Hampton",
+          "Kenneth Walker III",
+          "Caleb Williams",
+          "Luther Burden III",
+          "Ollie Gordon II",
+          "Khalil Shakir",
+          "Bills D/ST",
+          "Travis Kelce",
+          "Elic Ayomanor"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "familyName": null,
+      "analysis": "Nori Kastrati leads Jetmir Asllani / Peter Mardjonovic by 0.0."
+    },
+    {
+      "homeOwner": "Ben Vucetaj",
+      "awayOwner": "Ilir Asllani",
+      "home": {
+        "score": 0.0,
+        "projectedFinal": 94.1,
+        "winProbability": 0.49,
+        "yetToPlay": [
+          "Joe Burrow",
+          "Stefon Diggs",
+          "KC Concepcion",
+          "Malachi Fields",
+          "Quinshon Judkins",
+          "Justin Jefferson",
+          "Giants D/ST",
+          "Jacory Croskey-Merritt",
+          "Dalton Schultz"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "away": {
+        "score": 0.0,
+        "projectedFinal": 95.9,
+        "winProbability": 0.51,
+        "yetToPlay": [
+          "Bijan Robinson",
+          "George Pickens",
+          "Josh Allen",
+          "Carnell Tate",
+          "Chris Olave",
+          "Jalen Coker",
+          "Jonah Coleman",
+          "Buccaneers D/ST",
+          "Greg Dulcich"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
+      },
+      "familyName": null,
+      "analysis": "Ben Vucetaj leads Ilir Asllani by 0.0."
     },
     {
       "homeOwner": "Veton Gjonbalaj",
-      "awayOwner": "Ben Vucetaj",
+      "awayOwner": "Faton Muriqi",
       "home": {
-        "score": 82.6,
-        "projectedFinal": 97.8,
-        "winProbability": 0.83,
+        "score": 0.0,
+        "projectedFinal": 117.7,
+        "winProbability": 0.63,
         "yetToPlay": [
-          "Zach Charbonnet"
+          "Ja'Marr Chase",
+          "Mike Evans",
+          "Josh Jacobs",
+          "Tony Pollard",
+          "Nico Collins",
+          "Zach Charbonnet",
+          "Broncos D/ST",
+          "Brock Purdy",
+          "T.J. Hockenson"
         ],
-        "worstMistake": {
-          "benched": "Ja'Marr Chase",
-          "benchedPoints": 23.2,
-          "started": "Nico Collins",
-          "startedPoints": 3.0,
-          "margin": 20.2
-        },
-        "bestStarter": {
-          "name": "Brock Purdy",
-          "actual": 29.3,
-          "projected": 20.4,
-          "delta": 8.9
-        },
-        "worstStarter": {
-          "name": "Malik Nabers",
-          "actual": 3.7,
-          "projected": 12.5,
-          "delta": -8.8
-        }
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "away": {
-        "score": 91.2,
-        "projectedFinal": 91.2,
-        "winProbability": 0.17,
-        "yetToPlay": [],
-        "worstMistake": {
-          "benched": "Ladd McConkey",
-          "benchedPoints": 14.2,
-          "started": "Malachi Fields",
-          "startedPoints": 3.4,
-          "margin": 10.8
-        },
-        "bestStarter": {
-          "name": "Justin Jefferson",
-          "actual": 34.4,
-          "projected": 14.9,
-          "delta": 19.5
-        },
-        "worstStarter": {
-          "name": "Joe Burrow",
-          "actual": 10.2,
-          "projected": 19.1,
-          "delta": -8.9
-        }
+        "score": 0.0,
+        "projectedFinal": 92.8,
+        "winProbability": 0.37,
+        "yetToPlay": [
+          "James Cook III",
+          "Drake London",
+          "D'Andre Swift",
+          "Rome Odunze",
+          "Josh Downs",
+          "Chris Rodriguez Jr.",
+          "Bo Nix",
+          "Packers D/ST",
+          "AJ Barner"
+        ],
+        "worstMistake": null,
+        "bestStarter": null,
+        "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Ben Vucetaj leads Veton Gjonbalaj by 8.6."
+      "analysis": "Veton Gjonbalaj leads Faton Muriqi by 0.0."
     }
   ],
   "recentLines": [

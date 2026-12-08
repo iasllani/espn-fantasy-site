@@ -1,109 +1,109 @@
 {
-  "generatedAt": "2026-12-07T21:21:26.490441+00:00",
+  "generatedAt": "2026-12-08T20:07:56.345453+00:00",
   "seasonId": 2026,
   "lastWeek": {
-    "matchupPeriodId": 12,
-    "matchups": [
-      {
-        "homeOwner": "Rob Ricigliano",
-        "awayOwner": "Rilind Ahmetaj",
-        "homeScore": 69.1,
-        "awayScore": 107.22,
-        "winner": "Rilind Ahmetaj",
-        "loser": "Rob Ricigliano",
-        "recap": "Rilind Ahmetaj beat Rob Ricigliano 107.2-69.1."
-      },
-      {
-        "homeOwner": "Adam Vilajeti",
-        "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
-        "homeScore": 125.36,
-        "awayScore": 112.5,
-        "winner": "Adam Vilajeti",
-        "loser": "Jetmir Asllani / Peter Mardjonovic",
-        "recap": "Adam Vilajeti beat Jetmir Asllani / Peter Mardjonovic 125.4-112.5."
-      },
-      {
-        "homeOwner": "Rinor Ahmetaj",
-        "awayOwner": "Ilir Asllani",
-        "homeScore": 123.24,
-        "awayScore": 93.94,
-        "winner": "Rinor Ahmetaj",
-        "loser": "Ilir Asllani",
-        "recap": "Rinor Ahmetaj beat Ilir Asllani 123.2-93.9."
-      },
-      {
-        "homeOwner": "Flamur Muriqi",
-        "awayOwner": "Faton Muriqi",
-        "homeScore": 98.92,
-        "awayScore": 87.56,
-        "winner": "Flamur Muriqi",
-        "loser": "Faton Muriqi",
-        "recap": "Flamur Muriqi beat Faton Muriqi 98.9-87.6."
-      },
-      {
-        "homeOwner": "Arben Sinanaj",
-        "awayOwner": "Veton Gjonbalaj",
-        "homeScore": 139.62,
-        "awayScore": 83.34,
-        "winner": "Arben Sinanaj",
-        "loser": "Veton Gjonbalaj",
-        "recap": "Arben Sinanaj beat Veton Gjonbalaj 139.6-83.3."
-      },
-      {
-        "homeOwner": "Nori Kastrati",
-        "awayOwner": "Ben Vucetaj",
-        "homeScore": 151.3,
-        "awayScore": 91.84,
-        "winner": "Nori Kastrati",
-        "loser": "Ben Vucetaj",
-        "recap": "Nori Kastrati beat Ben Vucetaj 151.3-91.8."
-      }
-    ]
-  },
-  "thisWeek": {
     "matchupPeriodId": 13,
     "matchups": [
       {
         "homeOwner": "Adam Vilajeti",
         "awayOwner": "Rob Ricigliano",
-        "homeRecord": "5-7",
-        "awayRecord": "4-8",
-        "preview": "Adam Vilajeti (5-7) vs Rob Ricigliano (4-8)."
+        "homeScore": 99.2,
+        "awayScore": 56.9,
+        "winner": "Adam Vilajeti",
+        "loser": "Rob Ricigliano",
+        "recap": "Adam Vilajeti beat Rob Ricigliano 99.2-56.9."
       },
       {
         "homeOwner": "Rilind Ahmetaj",
         "awayOwner": "Rinor Ahmetaj",
-        "homeRecord": "3-9",
-        "awayRecord": "9-3",
-        "preview": "Rilind Ahmetaj (3-9) vs Rinor Ahmetaj (9-3)."
+        "homeScore": 68.8,
+        "awayScore": 88.72,
+        "winner": "Rinor Ahmetaj",
+        "loser": "Rilind Ahmetaj",
+        "recap": "Rinor Ahmetaj beat Rilind Ahmetaj 88.7-68.8."
       },
       {
         "homeOwner": "Jetmir Asllani / Peter Mardjonovic",
         "awayOwner": "Flamur Muriqi",
-        "homeRecord": "6-6",
-        "awayRecord": "8-4",
-        "preview": "Jetmir Asllani / Peter Mardjonovic (6-6) vs Flamur Muriqi (8-4)."
+        "homeScore": 86.08,
+        "awayScore": 123.96,
+        "winner": "Flamur Muriqi",
+        "loser": "Jetmir Asllani / Peter Mardjonovic",
+        "recap": "Flamur Muriqi beat Jetmir Asllani / Peter Mardjonovic 124.0-86.1."
       },
       {
         "homeOwner": "Ilir Asllani",
         "awayOwner": "Arben Sinanaj",
-        "homeRecord": "6-6",
-        "awayRecord": "9-3",
-        "preview": "Ilir Asllani (6-6) vs Arben Sinanaj (9-3)."
+        "homeScore": 98.08,
+        "awayScore": 100.76,
+        "winner": "Arben Sinanaj",
+        "loser": "Ilir Asllani",
+        "recap": "Arben Sinanaj beat Ilir Asllani 100.8-98.1."
       },
       {
         "homeOwner": "Faton Muriqi",
         "awayOwner": "Nori Kastrati",
-        "homeRecord": "6-6",
-        "awayRecord": "8-4",
-        "preview": "Faton Muriqi (6-6) vs Nori Kastrati (8-4)."
+        "homeScore": 126.82,
+        "awayScore": 84.12,
+        "winner": "Faton Muriqi",
+        "loser": "Nori Kastrati",
+        "recap": "Faton Muriqi beat Nori Kastrati 126.8-84.1."
       },
       {
         "homeOwner": "Veton Gjonbalaj",
         "awayOwner": "Ben Vucetaj",
-        "homeRecord": "3-9",
-        "awayRecord": "5-7",
-        "preview": "Veton Gjonbalaj (3-9) vs Ben Vucetaj (5-7)."
+        "homeScore": 108.12,
+        "awayScore": 89.24,
+        "winner": "Veton Gjonbalaj",
+        "loser": "Ben Vucetaj",
+        "recap": "Veton Gjonbalaj beat Ben Vucetaj 108.1-89.2."
+      }
+    ]
+  },
+  "thisWeek": {
+    "matchupPeriodId": 14,
+    "matchups": [
+      {
+        "homeOwner": "Rob Ricigliano",
+        "awayOwner": "Rinor Ahmetaj",
+        "homeRecord": "4-9",
+        "awayRecord": "10-3",
+        "preview": "Rob Ricigliano (4-9) vs Rinor Ahmetaj (10-3)."
+      },
+      {
+        "homeOwner": "Flamur Muriqi",
+        "awayOwner": "Adam Vilajeti",
+        "homeRecord": "9-4",
+        "awayRecord": "6-7",
+        "preview": "Flamur Muriqi (9-4) vs Adam Vilajeti (6-7)."
+      },
+      {
+        "homeOwner": "Arben Sinanaj",
+        "awayOwner": "Rilind Ahmetaj",
+        "homeRecord": "10-3",
+        "awayRecord": "3-10",
+        "preview": "Arben Sinanaj (10-3) vs Rilind Ahmetaj (3-10)."
+      },
+      {
+        "homeOwner": "Nori Kastrati",
+        "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
+        "homeRecord": "8-5",
+        "awayRecord": "6-7",
+        "preview": "Nori Kastrati (8-5) vs Jetmir Asllani / Peter Mardjonovic (6-7)."
+      },
+      {
+        "homeOwner": "Ben Vucetaj",
+        "awayOwner": "Ilir Asllani",
+        "homeRecord": "5-8",
+        "awayRecord": "6-7",
+        "preview": "Ben Vucetaj (5-8) vs Ilir Asllani (6-7)."
+      },
+      {
+        "homeOwner": "Veton Gjonbalaj",
+        "awayOwner": "Faton Muriqi",
+        "homeRecord": "4-9",
+        "awayRecord": "7-6",
+        "preview": "Veton Gjonbalaj (4-9) vs Faton Muriqi (7-6)."
       }
     ]
   }

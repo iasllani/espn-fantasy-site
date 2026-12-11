@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-08T15:46:09.684971+00:00",
+  "generatedAt": "2026-12-11T21:12:11.885284+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
-  "events": []
+  "events": [
+    {
+      "type": "under",
+      "owner": "Adam Vilajeti",
+      "player": "Rhamondre Stevenson",
+      "position": "RB",
+      "actual": 5.5,
+      "projected": 14.60726954,
+      "line": "Rhamondre Stevenson bombed his projection: 5.5 actual vs 14.6 projected, playing for Adam Vilajeti."
+    },
+    {
+      "type": "over",
+      "owner": "Rinor Ahmetaj",
+      "player": "Vikings D/ST",
+      "position": "D/ST",
+      "actual": 13.0,
+      "projected": 7.48779055,
+      "line": "Vikings D/ST crushed his projection: 13.0 actual vs 7.5 projected, playing for Rinor Ahmetaj."
+    }
+  ]
 }

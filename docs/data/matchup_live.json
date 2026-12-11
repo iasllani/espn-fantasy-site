@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:58:53.710085+00:00",
+  "generatedAt": "2026-12-11T00:55:04.971078+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Rinor Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 88.7,
+        "projectedFinal": 88.3,
         "winProbability": 0.37,
         "yetToPlay": [
           "Christian McCaffrey",
@@ -18,7 +18,7 @@
           "Jayden Daniels",
           "Texans D/ST",
           "Chig Okonkwo",
-          "Tank Dell",
+          "Jordyn Tyson",
           "Cam Skattebo"
         ],
         "worstMistake": null,
@@ -27,7 +27,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 110.7,
+        "projectedFinal": 110.6,
         "winProbability": 0.63,
         "yetToPlay": [
           "Derrick Henry",
@@ -96,8 +96,8 @@
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 112.2,
-        "winProbability": 0.52,
+        "projectedFinal": 112.3,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Jonathan Taylor",
           "Chuba Hubbard",
@@ -115,8 +115,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 108.9,
-        "winProbability": 0.48,
+        "projectedFinal": 96.7,
+        "winProbability": 0.41,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Ashton Jeanty",
@@ -140,8 +140,8 @@
       "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
       "home": {
         "score": 0.0,
-        "projectedFinal": 121.4,
-        "winProbability": 0.58,
+        "projectedFinal": 118.3,
+        "winProbability": 0.64,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
@@ -159,8 +159,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 106.5,
-        "winProbability": 0.42,
+        "projectedFinal": 94.2,
+        "winProbability": 0.36,
         "yetToPlay": [
           "Omarion Hampton",
           "Kenneth Walker III",
@@ -184,7 +184,7 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 0.0,
-        "projectedFinal": 95.6,
+        "projectedFinal": 95.5,
         "winProbability": 0.5,
         "yetToPlay": [
           "Ladd McConkey",
@@ -247,7 +247,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 103.9,
+        "projectedFinal": 104.0,
         "winProbability": 0.44,
         "yetToPlay": [
           "James Cook III",

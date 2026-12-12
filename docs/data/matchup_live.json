@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:00:46.091877+00:00",
+  "generatedAt": "2026-12-12T19:56:29.372279+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -88,7 +88,7 @@
       },
       "away": {
         "score": 5.5,
-        "projectedFinal": 92.6,
+        "projectedFinal": 92.5,
         "winProbability": 0.51,
         "yetToPlay": [
           "Zay Flowers",

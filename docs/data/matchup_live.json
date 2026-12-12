@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:56:29.372279+00:00",
+  "generatedAt": "2026-12-12T23:33:35.766882+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -122,8 +122,8 @@
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 2.4,
-        "projectedFinal": 107.8,
-        "winProbability": 0.57,
+        "projectedFinal": 110.4,
+        "winProbability": 0.58,
         "yetToPlay": [
           "Jonathan Taylor",
           "Chuba Hubbard",
@@ -151,7 +151,7 @@
       "away": {
         "score": 6.6,
         "projectedFinal": 97.2,
-        "winProbability": 0.43,
+        "winProbability": 0.42,
         "yetToPlay": [
           "Amon-Ra St. Brown",
           "Ashton Jeanty",
@@ -291,7 +291,7 @@
       "home": {
         "score": 7.3,
         "projectedFinal": 119.4,
-        "winProbability": 0.58,
+        "winProbability": 0.66,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Mike Evans",
@@ -318,8 +318,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 104.0,
-        "winProbability": 0.42,
+        "projectedFinal": 91.6,
+        "winProbability": 0.34,
         "yetToPlay": [
           "James Cook III",
           "Drake London",

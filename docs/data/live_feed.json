@@ -1,43 +1,79 @@
 {
-  "generatedAt": "2026-12-13T19:20:59.144176+00:00",
+  "generatedAt": "2026-12-13T23:22:09.808482+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "events": [
-    {
-      "type": "under",
-      "owner": "Adam Vilajeti",
-      "player": "Patrick Mahomes",
-      "position": "QB",
-      "actual": -0.92,
-      "projected": 17.30757108,
-      "line": "Patrick Mahomes bombed his projection: -0.9 actual vs 17.3 projected, playing for Adam Vilajeti."
-    },
     {
       "type": "benched",
       "owner": "Rilind Ahmetaj",
       "player": "Raheim Sanders",
       "position": "RB",
-      "actual": 16.4,
-      "projected": 8.15898748,
-      "line": "Rilind Ahmetaj benched Raheim Sanders, who scored 16.4 anyway."
+      "actual": 22.7,
+      "projected": 8.15907198,
+      "line": "Rilind Ahmetaj benched Raheim Sanders, who scored 22.7 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Jetmir Asllani / Peter Mardjonovic",
+      "player": "Ted Hurst III",
+      "position": "WR",
+      "actual": 22.5,
+      "projected": 6.94225798,
+      "line": "Jetmir Asllani / Peter Mardjonovic benched Ted Hurst III, who scored 22.5 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Nori Kastrati",
+      "player": "Cam Ward",
+      "position": "QB",
+      "actual": 21.54,
+      "projected": 16.39649721,
+      "line": "Nori Kastrati benched Cam Ward, who scored 21.5 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Arben Sinanaj",
+      "player": "Chuba Hubbard",
+      "position": "RB",
+      "actual": 38.5,
+      "projected": 21.1270245,
+      "line": "Chuba Hubbard crushed his projection: 38.5 actual vs 21.1 projected, playing for Arben Sinanaj."
+    },
+    {
+      "type": "benched",
+      "owner": "Ilir Asllani",
+      "player": "Cade Otton",
+      "position": "TE",
+      "actual": 17.0,
+      "projected": 6.04594602,
+      "line": "Ilir Asllani benched Cade Otton, who scored 17.0 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Nori Kastrati",
+      "player": "Jameson Williams",
+      "position": "WR",
+      "actual": 28.5,
+      "projected": 12.48879953,
+      "line": "Jameson Williams crushed his projection: 28.5 actual vs 12.5 projected, playing for Nori Kastrati."
+    },
+    {
+      "type": "benched",
+      "owner": "Flamur Muriqi",
+      "player": "Pat Bryant",
+      "position": "WR",
+      "actual": 15.9,
+      "projected": 7.97786226,
+      "line": "Flamur Muriqi benched Pat Bryant, who scored 15.9 anyway."
     },
     {
       "type": "under",
       "owner": "Rilind Ahmetaj",
       "player": "Joe Milton III",
       "position": "QB",
-      "actual": 1.82,
+      "actual": 1.96,
       "projected": 17.53461074,
-      "line": "Joe Milton III bombed his projection: 1.8 actual vs 17.5 projected, playing for Rilind Ahmetaj."
-    },
-    {
-      "type": "under",
-      "owner": "Jetmir Asllani / Peter Mardjonovic",
-      "player": "Kenneth Walker III",
-      "position": "RB",
-      "actual": 4.8,
-      "projected": 20.28151905,
-      "line": "Kenneth Walker III bombed his projection: 4.8 actual vs 20.3 projected, playing for Jetmir Asllani / Peter Mardjonovic."
+      "line": "Joe Milton III bombed his projection: 2.0 actual vs 17.5 projected, playing for Rilind Ahmetaj."
     },
     {
       "type": "under",
@@ -49,49 +85,13 @@
       "line": "DeVonta Smith bombed his projection: 0.0 actual vs 14.9 projected, playing for Rilind Ahmetaj."
     },
     {
-      "type": "under",
-      "owner": "Rob Ricigliano",
-      "player": "Jayden Daniels",
-      "position": "QB",
-      "actual": 4.1,
-      "projected": 17.78896925,
-      "line": "Jayden Daniels bombed his projection: 4.1 actual vs 17.8 projected, playing for Rob Ricigliano."
-    },
-    {
-      "type": "under",
-      "owner": "Ilir Asllani",
-      "player": "Bijan Robinson",
-      "position": "RB",
-      "actual": 2.9,
-      "projected": 16.43915896,
-      "line": "Bijan Robinson bombed his projection: 2.9 actual vs 16.4 projected, playing for Ilir Asllani."
-    },
-    {
-      "type": "under",
-      "owner": "Rinor Ahmetaj",
-      "player": "Bucky Irving",
-      "position": "RB",
-      "actual": 5.5,
-      "projected": 18.77767029,
-      "line": "Bucky Irving bombed his projection: 5.5 actual vs 18.8 projected, playing for Rinor Ahmetaj."
-    },
-    {
-      "type": "under",
-      "owner": "Ilir Asllani",
-      "player": "Jonah Coleman",
-      "position": "RB",
-      "actual": 2.8,
-      "projected": 15.5358065,
-      "line": "Jonah Coleman bombed his projection: 2.8 actual vs 15.5 projected, playing for Ilir Asllani."
-    },
-    {
-      "type": "under",
+      "type": "benched",
       "owner": "Veton Gjonbalaj",
-      "player": "Tony Pollard",
+      "player": "Travis Etienne Jr.",
       "position": "RB",
-      "actual": 3.3,
-      "projected": 15.45369042,
-      "line": "Tony Pollard bombed his projection: 3.3 actual vs 15.5 projected, playing for Veton Gjonbalaj."
+      "actual": 13.4,
+      "projected": 11.31615059,
+      "line": "Veton Gjonbalaj benched Travis Etienne Jr., who scored 13.4 anyway."
     }
   ]
 }

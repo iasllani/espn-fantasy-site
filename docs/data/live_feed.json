@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:22:09.808482+00:00",
+  "generatedAt": "2026-12-14T21:22:21.388274+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "events": [
@@ -22,6 +22,15 @@
       "line": "Jetmir Asllani / Peter Mardjonovic benched Ted Hurst III, who scored 22.5 anyway."
     },
     {
+      "type": "over",
+      "owner": "Arben Sinanaj",
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "actual": 38.6,
+      "projected": 16.54415645,
+      "line": "Jaxon Smith-Njigba crushed his projection: 38.6 actual vs 16.5 projected, playing for Arben Sinanaj."
+    },
+    {
       "type": "benched",
       "owner": "Nori Kastrati",
       "player": "Cam Ward",
@@ -38,6 +47,15 @@
       "actual": 38.5,
       "projected": 21.1270245,
       "line": "Chuba Hubbard crushed his projection: 38.5 actual vs 21.1 projected, playing for Arben Sinanaj."
+    },
+    {
+      "type": "benched",
+      "owner": "Rinor Ahmetaj",
+      "player": "Tre Tucker",
+      "position": "WR",
+      "actual": 17.2,
+      "projected": 7.05042328,
+      "line": "Rinor Ahmetaj benched Tre Tucker, who scored 17.2 anyway."
     },
     {
       "type": "benched",
@@ -67,31 +85,13 @@
       "line": "Flamur Muriqi benched Pat Bryant, who scored 15.9 anyway."
     },
     {
-      "type": "under",
-      "owner": "Rilind Ahmetaj",
-      "player": "Joe Milton III",
+      "type": "over",
+      "owner": "Ilir Asllani",
+      "player": "Josh Allen",
       "position": "QB",
-      "actual": 1.96,
-      "projected": 17.53461074,
-      "line": "Joe Milton III bombed his projection: 2.0 actual vs 17.5 projected, playing for Rilind Ahmetaj."
-    },
-    {
-      "type": "under",
-      "owner": "Rilind Ahmetaj",
-      "player": "DeVonta Smith",
-      "position": "WR",
-      "actual": 0.0,
-      "projected": 14.93368855,
-      "line": "DeVonta Smith bombed his projection: 0.0 actual vs 14.9 projected, playing for Rilind Ahmetaj."
-    },
-    {
-      "type": "benched",
-      "owner": "Veton Gjonbalaj",
-      "player": "Travis Etienne Jr.",
-      "position": "RB",
-      "actual": 13.4,
-      "projected": 11.31615059,
-      "line": "Veton Gjonbalaj benched Travis Etienne Jr., who scored 13.4 anyway."
+      "actual": 35.14,
+      "projected": 19.2590302,
+      "line": "Josh Allen crushed his projection: 35.1 actual vs 19.3 projected, playing for Ilir Asllani."
     }
   ]
 }

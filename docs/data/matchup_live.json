@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:22:23.671678+00:00",
+  "generatedAt": "2026-12-15T04:17:37.425257+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 14,
   "matchups": [
@@ -9,7 +9,7 @@
       "home": {
         "score": 77.1,
         "projectedFinal": 77.1,
-        "winProbability": 0.01,
+        "winProbability": 0.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Kaelon Black",
@@ -32,12 +32,10 @@
         }
       },
       "away": {
-        "score": 110.0,
-        "projectedFinal": 118.1,
-        "winProbability": 0.99,
-        "yetToPlay": [
-          "DK Metcalf"
-        ],
+        "score": 120.6,
+        "projectedFinal": 120.6,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Tre Tucker",
           "benchedPoints": 17.2,
@@ -59,18 +57,16 @@
         }
       },
       "familyName": null,
-      "analysis": "Rinor Ahmetaj leads Rob Ricigliano by 32.9."
+      "analysis": "Rinor Ahmetaj leads Rob Ricigliano by 43.5."
     },
     {
       "homeOwner": "Flamur Muriqi",
       "awayOwner": "Adam Vilajeti",
       "home": {
-        "score": 74.3,
-        "projectedFinal": 89.7,
-        "winProbability": 0.36,
-        "yetToPlay": [
-          "Trevor Lawrence"
-        ],
+        "score": 81.5,
+        "projectedFinal": 81.5,
+        "winProbability": 0.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Pat Bryant",
           "benchedPoints": 15.9,
@@ -85,16 +81,16 @@
           "delta": 9.0
         },
         "worstStarter": {
-          "name": "Saquon Barkley",
-          "actual": 5.6,
-          "projected": 12.9,
-          "delta": -7.3
+          "name": "Trevor Lawrence",
+          "actual": 7.2,
+          "projected": 15.4,
+          "delta": -8.2
         }
       },
       "away": {
         "score": 92.2,
         "projectedFinal": 92.2,
-        "winProbability": 0.64,
+        "winProbability": 1.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "RJ Harvey",
@@ -117,18 +113,16 @@
         }
       },
       "familyName": null,
-      "analysis": "Adam Vilajeti leads Flamur Muriqi by 17.9."
+      "analysis": "Adam Vilajeti leads Flamur Muriqi by 10.7."
     },
     {
       "homeOwner": "Arben Sinanaj",
       "awayOwner": "Rilind Ahmetaj",
       "home": {
-        "score": 151.6,
-        "projectedFinal": 161.9,
-        "winProbability": 0.99,
-        "yetToPlay": [
-          "Jakobi Meyers"
-        ],
+        "score": 170.9,
+        "projectedFinal": 170.9,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Jalen McMillan",
           "benchedPoints": 9.7,
@@ -150,12 +144,10 @@
         }
       },
       "away": {
-        "score": 54.0,
-        "projectedFinal": 65.2,
-        "winProbability": 0.01,
-        "yetToPlay": [
-          "Bhayshul Tuten"
-        ],
+        "score": 67.9,
+        "projectedFinal": 67.9,
+        "winProbability": 0.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Raheim Sanders",
           "benchedPoints": 22.7,
@@ -177,18 +169,16 @@
         }
       },
       "familyName": null,
-      "analysis": "Arben Sinanaj leads Rilind Ahmetaj by 97.6."
+      "analysis": "Arben Sinanaj leads Rilind Ahmetaj by 103.0."
     },
     {
       "homeOwner": "Nori Kastrati",
       "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
       "home": {
-        "score": 102.2,
-        "projectedFinal": 108.3,
-        "winProbability": 0.47,
-        "yetToPlay": [
-          "Steelers D/ST"
-        ],
+        "score": 112.2,
+        "projectedFinal": 112.2,
+        "winProbability": 1.0,
+        "yetToPlay": [],
         "worstMistake": {
           "benched": "Isiah Pacheco",
           "benchedPoints": 8.2,
@@ -212,7 +202,7 @@
       "away": {
         "score": 108.5,
         "projectedFinal": 108.5,
-        "winProbability": 0.53,
+        "winProbability": 0.0,
         "yetToPlay": [],
         "worstMistake": {
           "benched": "Ted Hurst III",
@@ -235,7 +225,7 @@
         }
       },
       "familyName": null,
-      "analysis": "Jetmir Asllani / Peter Mardjonovic leads Nori Kastrati by 6.3."
+      "analysis": "Nori Kastrati leads Jetmir Asllani / Peter Mardjonovic by 3.7."
     },
     {
       "homeOwner": "Ben Vucetaj",

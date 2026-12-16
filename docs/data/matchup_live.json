@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:21:27.313926+00:00",
+  "generatedAt": "2026-12-16T15:32:26.566344+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -140,14 +140,14 @@
       "awayOwner": "Ben Vucetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 132.8,
-        "winProbability": 0.67,
+        "projectedFinal": 134.1,
+        "winProbability": 0.68,
         "yetToPlay": [
           "Ja'Marr Chase",
+          "Malik Nabers",
           "Mike Evans",
           "Josh Jacobs",
           "Tony Pollard",
-          "Nico Collins",
           "Zach Charbonnet",
           "Broncos D/ST",
           "Brock Purdy",
@@ -160,7 +160,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 99.2,
-        "winProbability": 0.33,
+        "winProbability": 0.32,
         "yetToPlay": [
           "Ladd McConkey",
           "Joe Burrow",

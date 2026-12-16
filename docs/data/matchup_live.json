@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:32:26.566344+00:00",
+  "generatedAt": "2026-12-16T18:33:43.421868+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -52,18 +52,18 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 0.0,
-        "projectedFinal": 119.4,
-        "winProbability": 0.57,
+        "projectedFinal": 120.7,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
-          "Breece Hall",
           "Christian Watson",
           "Javonte Williams",
           "Deebo Samuel Sr.",
           "Steelers D/ST",
           "Jameson Williams",
-          "Cam Ward"
+          "Cam Ward",
+          "Sean Tucker"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -71,8 +71,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 105.3,
-        "winProbability": 0.43,
+        "projectedFinal": 108.8,
+        "winProbability": 0.44,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -81,8 +81,8 @@
           "Rome Odunze",
           "Bo Nix",
           "Braelon Allen",
-          "AJ Barner",
-          "Raiders D/ST"
+          "Packers D/ST",
+          "AJ Barner"
         ],
         "worstMistake": null,
         "bestStarter": null,

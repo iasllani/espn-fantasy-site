@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:33:43.421868+00:00",
+  "generatedAt": "2026-12-17T11:09:31.680779+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -8,18 +8,18 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 0.0,
-        "projectedFinal": 94.4,
-        "winProbability": 0.36,
+        "projectedFinal": 104.1,
+        "winProbability": 0.41,
         "yetToPlay": [
-          "Saquon Barkley",
+          "CeeDee Lamb",
           "Tee Higgins",
           "Emeka Egbuka",
           "Chase Brown",
           "Jordan Mason",
           "Isaiah Likely",
           "Trevor Lawrence",
-          "Adonai Mitchell",
-          "Jets D/ST"
+          "Jets D/ST",
+          "Pat Bryant"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -28,7 +28,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 121.2,
-        "winProbability": 0.64,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Bijan Robinson",
           "George Pickens",

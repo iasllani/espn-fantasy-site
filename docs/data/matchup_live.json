@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:09:31.680779+00:00",
+  "generatedAt": "2026-12-17T14:46:50.836395+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -96,7 +96,7 @@
       "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
       "home": {
         "score": 0.0,
-        "projectedFinal": 99.8,
+        "projectedFinal": 99.7,
         "winProbability": 0.46,
         "yetToPlay": [
           "Zay Flowers",
@@ -115,7 +115,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 106.6,
+        "projectedFinal": 107.1,
         "winProbability": 0.54,
         "yetToPlay": [
           "Omarion Hampton",
@@ -159,7 +159,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 99.2,
+        "projectedFinal": 99.1,
         "winProbability": 0.32,
         "yetToPlay": [
           "Ladd McConkey",

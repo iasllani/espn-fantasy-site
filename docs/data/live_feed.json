@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-16T00:37:04.584892+00:00",
+  "generatedAt": "2026-12-18T10:42:09.746826+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
-  "events": []
+  "events": [
+    {
+      "type": "under",
+      "owner": "Ben Vucetaj",
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "actual": 2.8,
+      "projected": 10.3937341,
+      "line": "Ladd McConkey bombed his projection: 2.8 actual vs 10.4 projected, playing for Ben Vucetaj."
+    },
+    {
+      "type": "over",
+      "owner": "Rob Ricigliano",
+      "player": "Christian McCaffrey",
+      "position": "RB",
+      "actual": 24.7,
+      "projected": 19.33146972,
+      "line": "Christian McCaffrey crushed his projection: 24.7 actual vs 19.3 projected, playing for Rob Ricigliano."
+    }
+  ]
 }

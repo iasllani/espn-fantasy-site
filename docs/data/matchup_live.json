@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:42:11.766194+00:00",
+  "generatedAt": "2026-12-18T14:32:59.760005+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -27,7 +27,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 121.3,
+        "projectedFinal": 121.2,
         "winProbability": 0.59,
         "yetToPlay": [
           "Bijan Robinson",
@@ -209,14 +209,14 @@
         "bestStarter": {
           "name": "Ladd McConkey",
           "actual": 2.8,
-          "projected": 10.4,
-          "delta": -7.6
+          "projected": 10.2,
+          "delta": -7.4
         },
         "worstStarter": {
           "name": "Ladd McConkey",
           "actual": 2.8,
-          "projected": 10.4,
-          "delta": -7.6
+          "projected": 10.2,
+          "delta": -7.4
         }
       },
       "familyName": null,
@@ -228,7 +228,7 @@
       "home": {
         "score": 24.7,
         "projectedFinal": 99.3,
-        "winProbability": 0.61,
+        "winProbability": 0.6,
         "yetToPlay": [
           "Rashee Rice",
           "Garrett Wilson",
@@ -255,8 +255,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 83.9,
-        "winProbability": 0.39,
+        "projectedFinal": 84.7,
+        "winProbability": 0.4,
         "yetToPlay": [
           "Ashton Jeanty",
           "DeVonta Smith",

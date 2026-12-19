@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:13:51.497463+00:00",
+  "generatedAt": "2026-12-19T13:44:42.371459+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -52,8 +52,8 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 7.5,
-        "projectedFinal": 117.7,
-        "winProbability": 0.55,
+        "projectedFinal": 118.7,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
@@ -81,7 +81,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 107.6,
-        "winProbability": 0.45,
+        "winProbability": 0.44,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -166,7 +166,7 @@
       "awayOwner": "Ben Vucetaj",
       "home": {
         "score": 35.7,
-        "projectedFinal": 134.5,
+        "projectedFinal": 134.4,
         "winProbability": 0.75,
         "yetToPlay": [
           "Ja'Marr Chase",

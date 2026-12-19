@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:32:59.760005+00:00",
+  "generatedAt": "2026-12-19T10:13:51.497463+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -17,9 +17,9 @@
           "Chase Brown",
           "Jordan Mason",
           "Isaiah Likely",
-          "Trevor Lawrence",
           "Jets D/ST",
-          "Pat Bryant"
+          "Pat Bryant",
+          "Shedeur Sanders"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -52,8 +52,8 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 7.5,
-        "projectedFinal": 115.9,
-        "winProbability": 0.54,
+        "projectedFinal": 117.7,
+        "winProbability": 0.55,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
@@ -61,8 +61,8 @@
           "Javonte Williams",
           "Steelers D/ST",
           "Jameson Williams",
-          "Cam Ward",
-          "Sean Tucker"
+          "Sean Tucker",
+          "Anthony Richardson Sr."
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -80,8 +80,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 108.8,
-        "winProbability": 0.46,
+        "projectedFinal": 107.6,
+        "winProbability": 0.45,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -105,7 +105,7 @@
       "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
       "home": {
         "score": 11.8,
-        "projectedFinal": 102.6,
+        "projectedFinal": 102.5,
         "winProbability": 0.5,
         "yetToPlay": [
           "Zay Flowers",
@@ -193,7 +193,7 @@
       },
       "away": {
         "score": 2.8,
-        "projectedFinal": 92.8,
+        "projectedFinal": 92.7,
         "winProbability": 0.25,
         "yetToPlay": [
           "Joe Burrow",
@@ -227,8 +227,8 @@
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 24.7,
-        "projectedFinal": 99.3,
-        "winProbability": 0.6,
+        "projectedFinal": 100.7,
+        "winProbability": 0.62,
         "yetToPlay": [
           "Rashee Rice",
           "Garrett Wilson",
@@ -255,8 +255,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 84.7,
-        "winProbability": 0.4,
+        "projectedFinal": 84.3,
+        "winProbability": 0.38,
         "yetToPlay": [
           "Ashton Jeanty",
           "DeVonta Smith",

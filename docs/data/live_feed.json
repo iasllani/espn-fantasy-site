@@ -1,25 +1,97 @@
 {
-  "generatedAt": "2026-12-18T10:42:09.746826+00:00",
+  "generatedAt": "2026-12-20T10:18:15.995013+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "events": [
+    {
+      "type": "over",
+      "owner": "Rinor Ahmetaj",
+      "player": "DJ Moore",
+      "position": "WR",
+      "actual": 26.3,
+      "projected": 11.01407335,
+      "line": "DJ Moore crushed his projection: 26.3 actual vs 11.0 projected, playing for Rinor Ahmetaj."
+    },
+    {
+      "type": "over",
+      "owner": "Jetmir Asllani / Peter Mardjonovic",
+      "player": "Caleb Williams",
+      "position": "QB",
+      "actual": 32.04,
+      "projected": 16.79500353,
+      "line": "Caleb Williams crushed his projection: 32.0 actual vs 16.8 projected, playing for Jetmir Asllani / Peter Mardjonovic."
+    },
+    {
+      "type": "benched",
+      "owner": "Rilind Ahmetaj",
+      "player": "Cooper Kupp",
+      "position": "WR",
+      "actual": 13.6,
+      "projected": 5.0124402,
+      "line": "Rilind Ahmetaj benched Cooper Kupp, who scored 13.6 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Jetmir Asllani / Peter Mardjonovic",
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "actual": 22.5,
+      "projected": 9.44023991,
+      "line": "Khalil Shakir crushed his projection: 22.5 actual vs 9.4 projected, playing for Jetmir Asllani / Peter Mardjonovic."
+    },
+    {
+      "type": "over",
+      "owner": "Rilind Ahmetaj",
+      "player": "Joe Milton III",
+      "position": "QB",
+      "actual": 22.8,
+      "projected": 10.85577945,
+      "line": "Joe Milton III crushed his projection: 22.8 actual vs 10.9 projected, playing for Rilind Ahmetaj."
+    },
+    {
+      "type": "under",
+      "owner": "Veton Gjonbalaj",
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "actual": 7.2,
+      "projected": 18.74569281,
+      "line": "Zach Charbonnet bombed his projection: 7.2 actual vs 18.7 projected, playing for Veton Gjonbalaj."
+    },
+    {
+      "type": "over",
+      "owner": "Ilir Asllani",
+      "player": "Josh Allen",
+      "position": "QB",
+      "actual": 32.54,
+      "projected": 21.48932475,
+      "line": "Josh Allen crushed his projection: 32.5 actual vs 21.5 projected, playing for Ilir Asllani."
+    },
+    {
+      "type": "over",
+      "owner": "Jetmir Asllani / Peter Mardjonovic",
+      "player": "Luther Burden III",
+      "position": "WR",
+      "actual": 18.2,
+      "projected": 10.11987942,
+      "line": "Luther Burden III crushed his projection: 18.2 actual vs 10.1 projected, playing for Jetmir Asllani / Peter Mardjonovic."
+    },
     {
       "type": "under",
       "owner": "Ben Vucetaj",
       "player": "Ladd McConkey",
       "position": "WR",
       "actual": 2.8,
-      "projected": 10.3937341,
-      "line": "Ladd McConkey bombed his projection: 2.8 actual vs 10.4 projected, playing for Ben Vucetaj."
+      "projected": 10.24356249,
+      "line": "Ladd McConkey bombed his projection: 2.8 actual vs 10.2 projected, playing for Ben Vucetaj."
     },
     {
       "type": "over",
-      "owner": "Rob Ricigliano",
-      "player": "Christian McCaffrey",
-      "position": "RB",
-      "actual": 24.7,
-      "projected": 19.33146972,
-      "line": "Christian McCaffrey crushed his projection: 24.7 actual vs 19.3 projected, playing for Rob Ricigliano."
+      "owner": "Rilind Ahmetaj",
+      "player": "DeVonta Smith",
+      "position": "WR",
+      "actual": 17.9,
+      "projected": 12.02341316,
+      "line": "DeVonta Smith crushed his projection: 17.9 actual vs 12.0 projected, playing for Rilind Ahmetaj."
     }
   ]
 }

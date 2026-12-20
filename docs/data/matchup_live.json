@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:18:18.333476+00:00",
+  "generatedAt": "2026-12-20T13:57:49.857794+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "matchups": [
@@ -61,7 +61,7 @@
       "home": {
         "score": 7.5,
         "projectedFinal": 119.6,
-        "winProbability": 0.6,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
@@ -88,8 +88,8 @@
       },
       "away": {
         "score": 45.2,
-        "projectedFinal": 105.0,
-        "winProbability": 0.4,
+        "projectedFinal": 105.2,
+        "winProbability": 0.41,
         "yetToPlay": [
           "Drake London",
           "Parker Washington",
@@ -119,8 +119,8 @@
       "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
       "home": {
         "score": 11.8,
-        "projectedFinal": 102.8,
-        "winProbability": 0.24,
+        "projectedFinal": 102.7,
+        "winProbability": 0.31,
         "yetToPlay": [
           "Zay Flowers",
           "Patrick Mahomes",
@@ -147,8 +147,8 @@
       },
       "away": {
         "score": 87.3,
-        "projectedFinal": 138.4,
-        "winProbability": 0.76,
+        "projectedFinal": 125.8,
+        "winProbability": 0.69,
         "yetToPlay": [
           "Kenneth Walker III",
           "Ollie Gordon II",
@@ -209,7 +209,7 @@
       },
       "away": {
         "score": 2.8,
-        "projectedFinal": 91.8,
+        "projectedFinal": 91.7,
         "winProbability": 0.29,
         "yetToPlay": [
           "Joe Burrow",

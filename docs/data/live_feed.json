@@ -1,8 +1,89 @@
 {
-  "generatedAt": "2026-12-20T10:18:15.995013+00:00",
+  "generatedAt": "2026-12-21T12:09:38.193811+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 15,
   "events": [
+    {
+      "type": "benched",
+      "owner": "Rinor Ahmetaj",
+      "player": "Bryce Young",
+      "position": "QB",
+      "actual": 30.5,
+      "projected": 16.9941757,
+      "line": "Rinor Ahmetaj benched Bryce Young, who scored 30.5 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Nori Kastrati",
+      "player": "Jordan Addison",
+      "position": "WR",
+      "actual": 20.1,
+      "projected": 7.44322124,
+      "line": "Nori Kastrati benched Jordan Addison, who scored 20.1 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Adam Vilajeti",
+      "player": "Tetairoa McMillan",
+      "position": "WR",
+      "actual": 31.6,
+      "projected": 12.32000693,
+      "line": "Tetairoa McMillan crushed his projection: 31.6 actual vs 12.3 projected, playing for Adam Vilajeti."
+    },
+    {
+      "type": "benched",
+      "owner": "Rinor Ahmetaj",
+      "player": "Lions D/ST",
+      "position": "D/ST",
+      "actual": 19.0,
+      "projected": 5.98330717,
+      "line": "Rinor Ahmetaj benched Lions D/ST, who scored 19.0 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Veton Gjonbalaj",
+      "player": "Kirk Cousins",
+      "position": "QB",
+      "actual": 18.78,
+      "projected": 14.3554673,
+      "line": "Veton Gjonbalaj benched Kirk Cousins, who scored 18.8 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Nori Kastrati",
+      "player": "Cam Ward",
+      "position": "QB",
+      "actual": 18.76,
+      "projected": 18.09331345,
+      "line": "Nori Kastrati benched Cam Ward, who scored 18.8 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Nori Kastrati",
+      "player": "Harrison Wallace III",
+      "position": "WR",
+      "actual": 16.9,
+      "projected": 7.41317853,
+      "line": "Nori Kastrati benched Harrison Wallace III, who scored 16.9 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Jetmir Asllani / Peter Mardjonovic",
+      "player": "Elic Ayomanor",
+      "position": "WR",
+      "actual": 16.0,
+      "projected": 6.28865971,
+      "line": "Jetmir Asllani / Peter Mardjonovic benched Elic Ayomanor, who scored 16.0 anyway."
+    },
+    {
+      "type": "over",
+      "owner": "Nori Kastrati",
+      "player": "Audric Estime",
+      "position": "RB",
+      "actual": 20.3,
+      "projected": 4.93259207,
+      "line": "Audric Estime crushed his projection: 20.3 actual vs 4.9 projected, playing for Nori Kastrati."
+    },
     {
       "type": "over",
       "owner": "Rinor Ahmetaj",
@@ -11,87 +92,6 @@
       "actual": 26.3,
       "projected": 11.01407335,
       "line": "DJ Moore crushed his projection: 26.3 actual vs 11.0 projected, playing for Rinor Ahmetaj."
-    },
-    {
-      "type": "over",
-      "owner": "Jetmir Asllani / Peter Mardjonovic",
-      "player": "Caleb Williams",
-      "position": "QB",
-      "actual": 32.04,
-      "projected": 16.79500353,
-      "line": "Caleb Williams crushed his projection: 32.0 actual vs 16.8 projected, playing for Jetmir Asllani / Peter Mardjonovic."
-    },
-    {
-      "type": "benched",
-      "owner": "Rilind Ahmetaj",
-      "player": "Cooper Kupp",
-      "position": "WR",
-      "actual": 13.6,
-      "projected": 5.0124402,
-      "line": "Rilind Ahmetaj benched Cooper Kupp, who scored 13.6 anyway."
-    },
-    {
-      "type": "over",
-      "owner": "Jetmir Asllani / Peter Mardjonovic",
-      "player": "Khalil Shakir",
-      "position": "WR",
-      "actual": 22.5,
-      "projected": 9.44023991,
-      "line": "Khalil Shakir crushed his projection: 22.5 actual vs 9.4 projected, playing for Jetmir Asllani / Peter Mardjonovic."
-    },
-    {
-      "type": "over",
-      "owner": "Rilind Ahmetaj",
-      "player": "Joe Milton III",
-      "position": "QB",
-      "actual": 22.8,
-      "projected": 10.85577945,
-      "line": "Joe Milton III crushed his projection: 22.8 actual vs 10.9 projected, playing for Rilind Ahmetaj."
-    },
-    {
-      "type": "under",
-      "owner": "Veton Gjonbalaj",
-      "player": "Zach Charbonnet",
-      "position": "RB",
-      "actual": 7.2,
-      "projected": 18.74569281,
-      "line": "Zach Charbonnet bombed his projection: 7.2 actual vs 18.7 projected, playing for Veton Gjonbalaj."
-    },
-    {
-      "type": "over",
-      "owner": "Ilir Asllani",
-      "player": "Josh Allen",
-      "position": "QB",
-      "actual": 32.54,
-      "projected": 21.48932475,
-      "line": "Josh Allen crushed his projection: 32.5 actual vs 21.5 projected, playing for Ilir Asllani."
-    },
-    {
-      "type": "over",
-      "owner": "Jetmir Asllani / Peter Mardjonovic",
-      "player": "Luther Burden III",
-      "position": "WR",
-      "actual": 18.2,
-      "projected": 10.11987942,
-      "line": "Luther Burden III crushed his projection: 18.2 actual vs 10.1 projected, playing for Jetmir Asllani / Peter Mardjonovic."
-    },
-    {
-      "type": "under",
-      "owner": "Ben Vucetaj",
-      "player": "Ladd McConkey",
-      "position": "WR",
-      "actual": 2.8,
-      "projected": 10.24356249,
-      "line": "Ladd McConkey bombed his projection: 2.8 actual vs 10.2 projected, playing for Ben Vucetaj."
-    },
-    {
-      "type": "over",
-      "owner": "Rilind Ahmetaj",
-      "player": "DeVonta Smith",
-      "position": "WR",
-      "actual": 17.9,
-      "projected": 12.02341316,
-      "line": "DeVonta Smith crushed his projection: 17.9 actual vs 12.0 projected, playing for Rilind Ahmetaj."
     }
   ]
 }

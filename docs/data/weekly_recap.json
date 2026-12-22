@@ -1,102 +1,100 @@
 {
-  "generatedAt": "2026-12-21T17:32:00.667261+00:00",
+  "generatedAt": "2026-12-22T15:40:17.656626+00:00",
   "seasonId": 2026,
   "lastWeek": {
-    "matchupPeriodId": 14,
-    "matchups": [
-      {
-        "homeOwner": "Rob Ricigliano",
-        "awayOwner": "Rinor Ahmetaj",
-        "homeScore": 77.06,
-        "awayScore": 120.58,
-        "winner": "Rinor Ahmetaj",
-        "loser": "Rob Ricigliano",
-        "recap": "Rinor Ahmetaj beat Rob Ricigliano 120.6-77.1."
-      },
-      {
-        "homeOwner": "Flamur Muriqi",
-        "awayOwner": "Adam Vilajeti",
-        "homeScore": 81.5,
-        "awayScore": 92.22,
-        "winner": "Adam Vilajeti",
-        "loser": "Flamur Muriqi",
-        "recap": "Adam Vilajeti beat Flamur Muriqi 92.2-81.5."
-      },
-      {
-        "homeOwner": "Arben Sinanaj",
-        "awayOwner": "Rilind Ahmetaj",
-        "homeScore": 170.88,
-        "awayScore": 67.86,
-        "winner": "Arben Sinanaj",
-        "loser": "Rilind Ahmetaj",
-        "recap": "Arben Sinanaj beat Rilind Ahmetaj 170.9-67.9."
-      },
-      {
-        "homeOwner": "Nori Kastrati",
-        "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
-        "homeScore": 112.24,
-        "awayScore": 108.48,
-        "winner": "Nori Kastrati",
-        "loser": "Jetmir Asllani / Peter Mardjonovic",
-        "recap": "Nori Kastrati beat Jetmir Asllani / Peter Mardjonovic 112.2-108.5."
-      },
-      {
-        "homeOwner": "Ben Vucetaj",
-        "awayOwner": "Ilir Asllani",
-        "homeScore": 83.88,
-        "awayScore": 145.54,
-        "winner": "Ilir Asllani",
-        "loser": "Ben Vucetaj",
-        "recap": "Ilir Asllani beat Ben Vucetaj 145.5-83.9."
-      },
-      {
-        "homeOwner": "Veton Gjonbalaj",
-        "awayOwner": "Faton Muriqi",
-        "homeScore": 110.18,
-        "awayScore": 99.96,
-        "winner": "Veton Gjonbalaj",
-        "loser": "Faton Muriqi",
-        "recap": "Veton Gjonbalaj beat Faton Muriqi 110.2-100.0."
-      }
-    ]
-  },
-  "thisWeek": {
     "matchupPeriodId": 15,
     "matchups": [
       {
         "homeOwner": "Flamur Muriqi",
         "awayOwner": "Ilir Asllani",
-        "homeRecord": "9-5",
-        "awayRecord": "7-7",
-        "preview": "Flamur Muriqi (9-5) vs Ilir Asllani (7-7)."
+        "homeScore": 73.62,
+        "awayScore": 105.24,
+        "winner": "Ilir Asllani",
+        "loser": "Flamur Muriqi",
+        "recap": "Ilir Asllani beat Flamur Muriqi 105.2-73.6."
       },
       {
         "homeOwner": "Nori Kastrati",
         "awayOwner": "Faton Muriqi",
-        "homeRecord": "9-5",
-        "awayRecord": "7-7",
-        "preview": "Nori Kastrati (9-5) vs Faton Muriqi (7-7)."
+        "homeScore": 132.6,
+        "awayScore": 101.14,
+        "winner": "Nori Kastrati",
+        "loser": "Faton Muriqi",
+        "recap": "Nori Kastrati beat Faton Muriqi 132.6-101.1."
       },
       {
         "homeOwner": "Adam Vilajeti",
         "awayOwner": "Jetmir Asllani / Peter Mardjonovic",
-        "homeRecord": "7-7",
-        "awayRecord": "6-8",
-        "preview": "Adam Vilajeti (7-7) vs Jetmir Asllani / Peter Mardjonovic (6-8)."
+        "homeScore": 103.86,
+        "awayScore": 122.74,
+        "winner": "Jetmir Asllani / Peter Mardjonovic",
+        "loser": "Adam Vilajeti",
+        "recap": "Jetmir Asllani / Peter Mardjonovic beat Adam Vilajeti 122.7-103.9."
       },
       {
         "homeOwner": "Veton Gjonbalaj",
         "awayOwner": "Ben Vucetaj",
-        "homeRecord": "5-9",
-        "awayRecord": "5-9",
-        "preview": "Veton Gjonbalaj (5-9) vs Ben Vucetaj (5-9)."
+        "homeScore": 134.88,
+        "awayScore": 65.18,
+        "winner": "Veton Gjonbalaj",
+        "loser": "Ben Vucetaj",
+        "recap": "Veton Gjonbalaj beat Ben Vucetaj 134.9-65.2."
       },
       {
         "homeOwner": "Rob Ricigliano",
         "awayOwner": "Rilind Ahmetaj",
-        "homeRecord": "4-10",
+        "homeScore": 100.18,
+        "awayScore": 118.8,
+        "winner": "Rilind Ahmetaj",
+        "loser": "Rob Ricigliano",
+        "recap": "Rilind Ahmetaj beat Rob Ricigliano 118.8-100.2."
+      }
+    ]
+  },
+  "thisWeek": {
+    "matchupPeriodId": 16,
+    "matchups": [
+      {
+        "homeOwner": "Arben Sinanaj",
+        "awayOwner": "Ilir Asllani",
+        "homeRecord": "11-3",
+        "awayRecord": "7-7",
+        "preview": "Arben Sinanaj (11-3) vs Ilir Asllani (7-7)."
+      },
+      {
+        "homeOwner": "Rinor Ahmetaj",
+        "awayOwner": "Nori Kastrati",
+        "homeRecord": "11-3",
+        "awayRecord": "9-5",
+        "preview": "Rinor Ahmetaj (11-3) vs Nori Kastrati (9-5)."
+      },
+      {
+        "homeOwner": "Flamur Muriqi",
+        "awayOwner": "Faton Muriqi",
+        "homeRecord": "9-5",
+        "awayRecord": "7-7",
+        "preview": "Flamur Muriqi (9-5) vs Faton Muriqi (7-7)."
+      },
+      {
+        "homeOwner": "Jetmir Asllani / Peter Mardjonovic",
+        "awayOwner": "Veton Gjonbalaj",
+        "homeRecord": "6-8",
+        "awayRecord": "5-9",
+        "preview": "Jetmir Asllani / Peter Mardjonovic (6-8) vs Veton Gjonbalaj (5-9)."
+      },
+      {
+        "homeOwner": "Adam Vilajeti",
+        "awayOwner": "Rilind Ahmetaj",
+        "homeRecord": "7-7",
         "awayRecord": "3-11",
-        "preview": "Rob Ricigliano (4-10) vs Rilind Ahmetaj (3-11)."
+        "preview": "Adam Vilajeti (7-7) vs Rilind Ahmetaj (3-11)."
+      },
+      {
+        "homeOwner": "Ben Vucetaj",
+        "awayOwner": "Rob Ricigliano",
+        "homeRecord": "5-9",
+        "awayRecord": "4-10",
+        "preview": "Ben Vucetaj (5-9) vs Rob Ricigliano (4-10)."
       }
     ]
   }

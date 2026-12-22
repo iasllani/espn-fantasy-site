@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:55:41.373585+00:00",
+  "generatedAt": "2026-12-22T15:27:19.012416+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -27,7 +27,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 99.6,
+        "projectedFinal": 99.7,
         "winProbability": 0.4,
         "yetToPlay": [
           "Bijan Robinson",
@@ -52,7 +52,7 @@
       "awayOwner": "Nori Kastrati",
       "home": {
         "score": 0.0,
-        "projectedFinal": 89.0,
+        "projectedFinal": 88.9,
         "winProbability": 0.3,
         "yetToPlay": [
           "DJ Moore",
@@ -71,7 +71,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 124.7,
+        "projectedFinal": 124.8,
         "winProbability": 0.7,
         "yetToPlay": [
           "Jahmyr Gibbs",
@@ -96,7 +96,7 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 0.0,
-        "projectedFinal": 99.7,
+        "projectedFinal": 99.4,
         "winProbability": 0.47,
         "yetToPlay": [
           "CeeDee Lamb",
@@ -115,7 +115,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 104.9,
+        "projectedFinal": 105.4,
         "winProbability": 0.53,
         "yetToPlay": [
           "James Cook III",
@@ -140,7 +140,7 @@
       "awayOwner": "Veton Gjonbalaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 102.7,
+        "projectedFinal": 103.0,
         "winProbability": 0.4,
         "yetToPlay": [
           "Omarion Hampton",
@@ -159,7 +159,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 120.8,
+        "projectedFinal": 121.1,
         "winProbability": 0.6,
         "yetToPlay": [
           "Ja'Marr Chase",
@@ -184,7 +184,7 @@
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 92.5,
+        "projectedFinal": 92.0,
         "winProbability": 0.44,
         "yetToPlay": [
           "Zay Flowers",

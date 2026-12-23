@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:43:23.834208+00:00",
+  "generatedAt": "2026-12-23T15:23:55.060033+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 0.0,
-        "projectedFinal": 117.9,
-        "winProbability": 0.6,
+        "projectedFinal": 116.2,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Jonathan Taylor",
           "Trey McBride",
@@ -18,8 +18,8 @@
           "Blake Corum",
           "Jakobi Meyers",
           "Jordan Love",
-          "Mack Hollins",
-          "Panthers D/ST"
+          "Panthers D/ST",
+          "Jahan Dotson"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -28,7 +28,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 99.3,
-        "winProbability": 0.4,
+        "winProbability": 0.41,
         "yetToPlay": [
           "Bijan Robinson",
           "George Pickens",
@@ -96,8 +96,8 @@
       "awayOwner": "Faton Muriqi",
       "home": {
         "score": 0.0,
-        "projectedFinal": 86.1,
-        "winProbability": 0.39,
+        "projectedFinal": 99.3,
+        "winProbability": 0.47,
         "yetToPlay": [
           "CeeDee Lamb",
           "Tee Higgins",
@@ -116,7 +116,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 104.6,
-        "winProbability": 0.61,
+        "winProbability": 0.53,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -140,8 +140,8 @@
       "awayOwner": "Veton Gjonbalaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 102.9,
-        "winProbability": 0.4,
+        "projectedFinal": 103.9,
+        "winProbability": 0.41,
         "yetToPlay": [
           "Omarion Hampton",
           "Kenneth Walker III",
@@ -159,8 +159,8 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 120.6,
-        "winProbability": 0.6,
+        "projectedFinal": 121.1,
+        "winProbability": 0.59,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Malik Nabers",
@@ -203,7 +203,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 102.0,
+        "projectedFinal": 102.1,
         "winProbability": 0.56,
         "yetToPlay": [
           "Ashton Jeanty",
@@ -228,8 +228,8 @@
       "awayOwner": "Rob Ricigliano",
       "home": {
         "score": 0.0,
-        "projectedFinal": 95.7,
-        "winProbability": 0.55,
+        "projectedFinal": 88.8,
+        "winProbability": 0.51,
         "yetToPlay": [
           "Ladd McConkey",
           "Joe Burrow",
@@ -248,7 +248,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 87.4,
-        "winProbability": 0.45,
+        "winProbability": 0.49,
         "yetToPlay": [
           "Christian McCaffrey",
           "Rashee Rice",

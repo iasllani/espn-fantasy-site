@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:49:12.944720+00:00",
+  "generatedAt": "2026-12-24T15:17:30.427857+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -203,7 +203,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 103.0,
+        "projectedFinal": 102.3,
         "winProbability": 0.56,
         "yetToPlay": [
           "Ashton Jeanty",
@@ -228,7 +228,7 @@
       "awayOwner": "Rob Ricigliano",
       "home": {
         "score": 0.0,
-        "projectedFinal": 88.8,
+        "projectedFinal": 88.5,
         "winProbability": 0.51,
         "yetToPlay": [
           "Ladd McConkey",

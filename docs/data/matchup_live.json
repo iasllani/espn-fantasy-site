@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:17:30.427857+00:00",
+  "generatedAt": "2026-12-25T11:43:04.802337+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 0.0,
-        "projectedFinal": 116.4,
+        "projectedFinal": 116.5,
         "winProbability": 0.55,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -52,15 +52,15 @@
       "awayOwner": "Nori Kastrati",
       "home": {
         "score": 0.0,
-        "projectedFinal": 88.9,
-        "winProbability": 0.31,
+        "projectedFinal": 97.4,
+        "winProbability": 0.36,
         "yetToPlay": [
           "DJ Moore",
           "DK Metcalf",
           "Sam LaPorta",
           "Dak Prescott",
           "Tre Tucker",
-          "Bucky Irving",
+          "Justice Hill",
           "Vikings D/ST",
           "Matthew Golden",
           "Derrick Henry"
@@ -72,7 +72,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 122.5,
-        "winProbability": 0.69,
+        "winProbability": 0.64,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
@@ -97,7 +97,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 99.5,
-        "winProbability": 0.47,
+        "winProbability": 0.48,
         "yetToPlay": [
           "CeeDee Lamb",
           "Tee Higgins",
@@ -116,7 +116,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 103.9,
-        "winProbability": 0.53,
+        "winProbability": 0.52,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -141,7 +141,7 @@
       "home": {
         "score": 0.0,
         "projectedFinal": 109.7,
-        "winProbability": 0.52,
+        "winProbability": 0.44,
         "yetToPlay": [
           "Omarion Hampton",
           "Kenneth Walker III",
@@ -159,15 +159,15 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 106.4,
-        "winProbability": 0.48,
+        "projectedFinal": 120.3,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Ja'Marr Chase",
           "Malik Nabers",
+          "Travis Etienne Jr.",
           "Mike Evans",
           "Josh Jacobs",
           "Tony Pollard",
-          "Zach Charbonnet",
           "Broncos D/ST",
           "Brock Purdy",
           "T.J. Hockenson"
@@ -184,18 +184,14 @@
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 92.2,
-        "winProbability": 0.44,
+        "projectedFinal": 62.8,
+        "winProbability": 0.34,
         "yetToPlay": [
           "Zay Flowers",
           "George Kittle",
           "Patrick Mahomes",
-          "Jaylen Waddle",
-          "Tyler Allgeier",
           "Tetairoa McMillan",
-          "Rhamondre Stevenson",
-          "Kyren Williams",
-          "Browns D/ST"
+          "Rhamondre Stevenson"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -203,18 +199,14 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 102.3,
-        "winProbability": 0.56,
+        "projectedFinal": 83.5,
+        "winProbability": 0.66,
         "yetToPlay": [
           "Ashton Jeanty",
-          "DeVonta Smith",
-          "Harold Fannin Jr.",
-          "Denzel Boston",
-          "Bears D/ST",
-          "Joe Milton III",
           "Amon-Ra St. Brown",
           "Bhayshul Tuten",
-          "Sean Tucker"
+          "Sean Tucker",
+          "Justin Herbert"
         ],
         "worstMistake": null,
         "bestStarter": null,
@@ -228,8 +220,8 @@
       "awayOwner": "Rob Ricigliano",
       "home": {
         "score": 0.0,
-        "projectedFinal": 88.5,
-        "winProbability": 0.51,
+        "projectedFinal": 82.2,
+        "winProbability": 0.45,
         "yetToPlay": [
           "Ladd McConkey",
           "Joe Burrow",
@@ -238,34 +230,52 @@
           "Justin Jefferson",
           "Samaje Perine",
           "Giants D/ST",
-          "Jacory Croskey-Merritt",
-          "Dalton Schultz"
+          "Jacory Croskey-Merritt"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Dalton Schultz",
+          "actual": 0.0,
+          "projected": 6.1,
+          "delta": -6.1
+        },
+        "worstStarter": {
+          "name": "Dalton Schultz",
+          "actual": 0.0,
+          "projected": 6.1,
+          "delta": -6.1
+        }
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 87.0,
-        "winProbability": 0.49,
+        "score": 10.0,
+        "projectedFinal": 89.7,
+        "winProbability": 0.55,
         "yetToPlay": [
           "Christian McCaffrey",
           "Rashee Rice",
           "Garrett Wilson",
           "Kyle Monangai",
           "Jayden Daniels",
-          "Texans D/ST",
           "Chig Okonkwo",
           "Jordyn Tyson",
           "Cam Skattebo"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Texans D/ST",
+          "actual": 10.0,
+          "projected": 7.3,
+          "delta": 2.7
+        },
+        "worstStarter": {
+          "name": "Texans D/ST",
+          "actual": 10.0,
+          "projected": 7.3,
+          "delta": 2.7
+        }
       },
       "familyName": null,
-      "analysis": "Ben Vucetaj leads Rob Ricigliano by 0.0."
+      "analysis": "Rob Ricigliano leads Ben Vucetaj by 10.0."
     }
   ],
   "recentLines": [

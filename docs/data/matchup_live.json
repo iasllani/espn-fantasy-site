@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:11:39.168320+00:00",
+  "generatedAt": "2026-12-26T14:36:10.828719+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -8,7 +8,7 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 51.9,
-        "projectedFinal": 120.9,
+        "projectedFinal": 121.0,
         "winProbability": 0.67,
         "yetToPlay": [
           "Jonathan Taylor",
@@ -66,7 +66,7 @@
       "awayOwner": "Nori Kastrati",
       "home": {
         "score": 27.0,
-        "projectedFinal": 99.7,
+        "projectedFinal": 100.7,
         "winProbability": 0.38,
         "yetToPlay": [
           "DK Metcalf",
@@ -93,7 +93,7 @@
       },
       "away": {
         "score": 8.1,
-        "projectedFinal": 117.8,
+        "projectedFinal": 118.2,
         "winProbability": 0.62,
         "yetToPlay": [
           "Jahmyr Gibbs",

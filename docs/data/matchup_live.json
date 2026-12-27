@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:36:10.828719+00:00",
+  "generatedAt": "2026-12-27T11:20:15.412837+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "matchups": [
@@ -7,11 +7,10 @@
       "homeOwner": "Arben Sinanaj",
       "awayOwner": "Ilir Asllani",
       "home": {
-        "score": 51.9,
-        "projectedFinal": 121.0,
-        "winProbability": 0.67,
+        "score": 64.9,
+        "projectedFinal": 118.0,
+        "winProbability": 0.66,
         "yetToPlay": [
-          "Jonathan Taylor",
           "Trey McBride",
           "Chuba Hubbard",
           "Jakobi Meyers",
@@ -26,16 +25,16 @@
           "delta": 6.1
         },
         "worstStarter": {
-          "name": "Jordan Love",
-          "actual": 15.2,
-          "projected": 17.8,
-          "delta": -2.6
+          "name": "Jonathan Taylor",
+          "actual": 13.0,
+          "projected": 16.0,
+          "delta": -3.0
         }
       },
       "away": {
         "score": 47.4,
         "projectedFinal": 102.5,
-        "winProbability": 0.33,
+        "winProbability": 0.34,
         "yetToPlay": [
           "George Pickens",
           "Chris Olave",
@@ -59,22 +58,21 @@
         }
       },
       "familyName": null,
-      "analysis": "Arben Sinanaj leads Ilir Asllani by 4.5."
+      "analysis": "Arben Sinanaj leads Ilir Asllani by 17.5."
     },
     {
       "homeOwner": "Rinor Ahmetaj",
       "awayOwner": "Nori Kastrati",
       "home": {
-        "score": 27.0,
-        "projectedFinal": 100.7,
-        "winProbability": 0.38,
+        "score": 34.0,
+        "projectedFinal": 100.6,
+        "winProbability": 0.4,
         "yetToPlay": [
           "DK Metcalf",
           "Sam LaPorta",
           "Dak Prescott",
           "Tre Tucker",
           "Justice Hill",
-          "Vikings D/ST",
           "Derrick Henry"
         ],
         "worstMistake": null,
@@ -85,21 +83,20 @@
           "delta": 1.8
         },
         "worstStarter": {
-          "name": "Matthew Golden",
-          "actual": 14.5,
-          "projected": 14.0,
-          "delta": 0.5
+          "name": "Vikings D/ST",
+          "actual": 7.0,
+          "projected": 7.1,
+          "delta": -0.1
         }
       },
       "away": {
-        "score": 8.1,
-        "projectedFinal": 118.2,
-        "winProbability": 0.62,
+        "score": 12.8,
+        "projectedFinal": 113.6,
+        "winProbability": 0.6,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
           "Javonte Williams",
-          "Jordan Addison",
           "Jameson Williams",
           "Cam Ward",
           "Harrison Wallace III",
@@ -107,10 +104,10 @@
         ],
         "worstMistake": null,
         "bestStarter": {
-          "name": "Christian Watson",
-          "actual": 8.1,
-          "projected": 13.5,
-          "delta": -5.5
+          "name": "Jordan Addison",
+          "actual": 4.7,
+          "projected": 9.3,
+          "delta": -4.6
         },
         "worstStarter": {
           "name": "Christian Watson",
@@ -120,24 +117,22 @@
         }
       },
       "familyName": null,
-      "analysis": "Rinor Ahmetaj leads Nori Kastrati by 18.9."
+      "analysis": "Rinor Ahmetaj leads Nori Kastrati by 21.2."
     },
     {
       "homeOwner": "Flamur Muriqi",
       "awayOwner": "Faton Muriqi",
       "home": {
-        "score": 22.1,
-        "projectedFinal": 111.2,
-        "winProbability": 0.59,
+        "score": 36.4,
+        "projectedFinal": 102.4,
+        "winProbability": 0.52,
         "yetToPlay": [
           "CeeDee Lamb",
-          "Tee Higgins",
           "Emeka Egbuka",
-          "Chase Brown",
-          "Jordan Mason",
+          "Jonathon Brooks",
           "Isaiah Likely",
-          "Jets D/ST",
-          "Shedeur Sanders"
+          "Trevor Lawrence",
+          "Jets D/ST"
         ],
         "worstMistake": null,
         "bestStarter": {
@@ -147,16 +142,16 @@
           "delta": 11.8
         },
         "worstStarter": {
-          "name": "Pat Bryant",
-          "actual": 22.1,
-          "projected": 10.3,
-          "delta": 11.8
+          "name": "Tee Higgins",
+          "actual": 6.8,
+          "projected": 11.1,
+          "delta": -4.3
         }
       },
       "away": {
         "score": 75.4,
         "projectedFinal": 100.4,
-        "winProbability": 0.41,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Drake London",
           "Parker Washington",
@@ -177,7 +172,7 @@
         }
       },
       "familyName": "Muriqi",
-      "analysis": "Faton Muriqi leads Flamur Muriqi by 53.3."
+      "analysis": "Faton Muriqi leads Flamur Muriqi by 39.0."
     },
     {
       "homeOwner": "Jetmir Asllani / Peter Mardjonovic",
@@ -185,7 +180,7 @@
       "home": {
         "score": 43.8,
         "projectedFinal": 100.7,
-        "winProbability": 0.48,
+        "winProbability": 0.56,
         "yetToPlay": [
           "Omarion Hampton",
           "Kenneth Walker III",
@@ -208,19 +203,23 @@
         }
       },
       "away": {
-        "score": 11.6,
-        "projectedFinal": 103.0,
-        "winProbability": 0.52,
+        "score": 29.5,
+        "projectedFinal": 95.0,
+        "winProbability": 0.44,
         "yetToPlay": [
-          "Ja'Marr Chase",
           "Malik Nabers",
           "Travis Etienne Jr.",
           "Mike Evans",
           "Tony Pollard",
-          "Brock Purdy",
-          "T.J. Hockenson"
+          "Brock Purdy"
         ],
-        "worstMistake": null,
+        "worstMistake": {
+          "benched": "Antonio Williams",
+          "benchedPoints": 18.8,
+          "started": "Ja'Marr Chase",
+          "startedPoints": 11.5,
+          "margin": 7.3
+        },
         "bestStarter": {
           "name": "Broncos D/ST",
           "actual": 7.0,
@@ -235,7 +234,7 @@
         }
       },
       "familyName": null,
-      "analysis": "Jetmir Asllani / Peter Mardjonovic leads Veton Gjonbalaj by 32.2."
+      "analysis": "Jetmir Asllani / Peter Mardjonovic leads Veton Gjonbalaj by 14.3."
     },
     {
       "homeOwner": "Adam Vilajeti",
@@ -277,43 +276,43 @@
       "homeOwner": "Ben Vucetaj",
       "awayOwner": "Rob Ricigliano",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 82.2,
-        "winProbability": 0.47,
+        "score": 81.2,
+        "projectedFinal": 114.9,
+        "winProbability": 0.84,
         "yetToPlay": [
           "Ladd McConkey",
-          "Joe Burrow",
           "KC Concepcion",
-          "Caleb Douglas",
-          "Justin Jefferson",
-          "Samaje Perine",
-          "Giants D/ST",
-          "Jacory Croskey-Merritt"
+          "Quinshon Judkins",
+          "Giants D/ST"
         ],
-        "worstMistake": null,
+        "worstMistake": {
+          "benched": "Tyler Warren",
+          "benchedPoints": 17.8,
+          "started": "Dalton Schultz",
+          "startedPoints": 0.0,
+          "margin": 17.8
+        },
         "bestStarter": {
-          "name": "Dalton Schultz",
-          "actual": 0.0,
-          "projected": 6.1,
-          "delta": -6.1
+          "name": "Samaje Perine",
+          "actual": 30.1,
+          "projected": 14.3,
+          "delta": 15.8
         },
         "worstStarter": {
-          "name": "Dalton Schultz",
-          "actual": 0.0,
-          "projected": 6.1,
-          "delta": -6.1
+          "name": "Justin Jefferson",
+          "actual": 8.9,
+          "projected": 16.1,
+          "delta": -7.2
         }
       },
       "away": {
-        "score": 17.3,
-        "projectedFinal": 86.6,
-        "winProbability": 0.53,
+        "score": 34.3,
+        "projectedFinal": 85.0,
+        "winProbability": 0.16,
         "yetToPlay": [
           "Christian McCaffrey",
           "Rashee Rice",
           "Garrett Wilson",
-          "Jayden Daniels",
-          "Chig Okonkwo",
           "Jordyn Tyson",
           "Cam Skattebo"
         ],
@@ -332,7 +331,7 @@
         }
       },
       "familyName": null,
-      "analysis": "Rob Ricigliano leads Ben Vucetaj by 17.3."
+      "analysis": "Ben Vucetaj leads Rob Ricigliano by 46.9."
     }
   ],
   "recentLines": [

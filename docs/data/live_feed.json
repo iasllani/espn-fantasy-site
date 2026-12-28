@@ -1,15 +1,33 @@
 {
-  "generatedAt": "2026-12-27T11:20:12.421532+00:00",
+  "generatedAt": "2026-12-28T13:33:03.858896+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 16,
   "events": [
+    {
+      "type": "benched",
+      "owner": "Nori Kastrati",
+      "player": "Audric Estime",
+      "position": "RB",
+      "actual": 22.2,
+      "projected": 5.57329279,
+      "line": "Nori Kastrati benched Audric Estime, who scored 22.2 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Ben Vucetaj",
+      "player": "Caleb Douglas",
+      "position": "WR",
+      "actual": 22.0,
+      "projected": 8.76085034,
+      "line": "Ben Vucetaj benched Caleb Douglas, who scored 22.0 anyway."
+    },
     {
       "type": "benched",
       "owner": "Veton Gjonbalaj",
       "player": "Antonio Williams",
       "position": "WR",
       "actual": 18.8,
-      "projected": 7.16671908,
+      "projected": 7.16663878,
       "line": "Veton Gjonbalaj benched Antonio Williams, who scored 18.8 anyway."
     },
     {
@@ -20,6 +38,33 @@
       "actual": 17.8,
       "projected": 7.99206005,
       "line": "Ben Vucetaj benched Tyler Warren, who scored 17.8 anyway."
+    },
+    {
+      "type": "benched",
+      "owner": "Adam Vilajeti",
+      "player": "Browns D/ST",
+      "position": "D/ST",
+      "actual": 17.0,
+      "projected": 6.84573447,
+      "line": "Adam Vilajeti benched Browns D/ST, who scored 17.0 anyway."
+    },
+    {
+      "type": "under",
+      "owner": "Veton Gjonbalaj",
+      "player": "Brock Purdy",
+      "position": "QB",
+      "actual": 2.64,
+      "projected": 19.19689898,
+      "line": "Brock Purdy bombed his projection: 2.6 actual vs 19.2 projected, playing for Veton Gjonbalaj."
+    },
+    {
+      "type": "benched",
+      "owner": "Rilind Ahmetaj",
+      "player": "Denzel Boston",
+      "position": "WR",
+      "actual": 16.4,
+      "projected": 9.7625153,
+      "line": "Rilind Ahmetaj benched Denzel Boston, who scored 16.4 anyway."
     },
     {
       "type": "over",
@@ -41,57 +86,12 @@
     },
     {
       "type": "benched",
-      "owner": "Ilir Asllani",
-      "player": "C.J. Stroud",
-      "position": "QB",
-      "actual": 14.06,
-      "projected": 17.3787043,
-      "line": "Ilir Asllani benched C.J. Stroud, who scored 14.1 anyway."
-    },
-    {
-      "type": "benched",
-      "owner": "Veton Gjonbalaj",
-      "player": "Kirk Cousins",
-      "position": "QB",
-      "actual": 13.34,
-      "projected": 14.45243212,
-      "line": "Veton Gjonbalaj benched Kirk Cousins, who scored 13.3 anyway."
-    },
-    {
-      "type": "under",
-      "owner": "Jetmir Asllani / Peter Mardjonovic",
-      "player": "Caleb Williams",
-      "position": "QB",
-      "actual": 7.4,
-      "projected": 19.65028699,
-      "line": "Caleb Williams bombed his projection: 7.4 actual vs 19.7 projected, playing for Jetmir Asllani / Peter Mardjonovic."
-    },
-    {
-      "type": "over",
       "owner": "Flamur Muriqi",
-      "player": "Pat Bryant",
-      "position": "WR",
-      "actual": 22.1,
-      "projected": 10.34367633,
-      "line": "Pat Bryant crushed his projection: 22.1 actual vs 10.3 projected, playing for Flamur Muriqi."
-    },
-    {
-      "type": "over",
-      "owner": "Ben Vucetaj",
-      "player": "Jacory Croskey-Merritt",
-      "position": "RB",
-      "actual": 20.7,
-      "projected": 9.16091557,
-      "line": "Jacory Croskey-Merritt crushed his projection: 20.7 actual vs 9.2 projected, playing for Ben Vucetaj."
-    },
-    {
-      "type": "over",
-      "owner": "Jetmir Asllani / Peter Mardjonovic",
-      "player": "Khalil Shakir",
-      "position": "WR",
-      "actual": 19.8,
-      "projected": 9.70582004,
-      "line": "Khalil Shakir crushed his projection: 19.8 actual vs 9.7 projected, playing for Jetmir Asllani / Peter Mardjonovic."
+      "player": "Shedeur Sanders",
+      "position": "QB",
+      "actual": 14.68,
+      "projected": 14.90765689,
+      "line": "Flamur Muriqi benched Shedeur Sanders, who scored 14.7 anyway."
     }
   ]
 }

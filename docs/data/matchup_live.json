@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:55:09.672507+00:00",
+  "generatedAt": "2026-12-29T16:06:53.443912+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -8,8 +8,8 @@
       "awayOwner": "Nori Kastrati",
       "home": {
         "score": 0.0,
-        "projectedFinal": 113.8,
-        "winProbability": 0.47,
+        "projectedFinal": 117.4,
+        "winProbability": 0.49,
         "yetToPlay": [
           "Jonathan Taylor",
           "Trey McBride",
@@ -17,8 +17,8 @@
           "Jaxon Smith-Njigba",
           "Blake Corum",
           "Jakobi Meyers",
+          "Chiefs D/ST",
           "Jordan Love",
-          "Panthers D/ST",
           "Jahan Dotson"
         ],
         "worstMistake": null,
@@ -28,7 +28,7 @@
       "away": {
         "score": 0.0,
         "projectedFinal": 119.8,
-        "winProbability": 0.53,
+        "winProbability": 0.51,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",

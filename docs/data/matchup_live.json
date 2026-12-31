@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:36:02.493767+00:00",
+  "generatedAt": "2026-12-31T15:53:47.444014+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -52,7 +52,7 @@
       "awayOwner": "Ilir Asllani",
       "home": {
         "score": 0.0,
-        "projectedFinal": 102.7,
+        "projectedFinal": 102.8,
         "winProbability": 0.55,
         "yetToPlay": [
           "DJ Moore",
@@ -71,7 +71,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 95.2,
+        "projectedFinal": 95.1,
         "winProbability": 0.45,
         "yetToPlay": [
           "George Pickens",
@@ -199,7 +199,7 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 89.3,
+        "projectedFinal": 89.4,
         "winProbability": 0.33,
         "yetToPlay": [
           "Ladd McConkey",

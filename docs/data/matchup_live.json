@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:53:47.444014+00:00",
+  "generatedAt": "2027-01-01T13:02:52.472694+00:00",
   "seasonId": 2026,
   "matchupPeriodId": 17,
   "matchups": [
@@ -7,9 +7,9 @@
       "homeOwner": "Arben Sinanaj",
       "awayOwner": "Nori Kastrati",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 120.3,
-        "winProbability": 0.5,
+        "score": 3.6,
+        "projectedFinal": 115.3,
+        "winProbability": 0.47,
         "yetToPlay": [
           "Jonathan Taylor",
           "Trey McBride",
@@ -18,17 +18,26 @@
           "Blake Corum",
           "Jakobi Meyers",
           "Chiefs D/ST",
-          "Jordan Love",
-          "Ja'Kobi Lane"
+          "Jordan Love"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Ja'Kobi Lane",
+          "actual": 3.6,
+          "projected": 8.6,
+          "delta": -5.0
+        },
+        "worstStarter": {
+          "name": "Ja'Kobi Lane",
+          "actual": 3.6,
+          "projected": 8.6,
+          "delta": -5.0
+        }
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 119.8,
-        "winProbability": 0.5,
+        "projectedFinal": 120.1,
+        "winProbability": 0.53,
         "yetToPlay": [
           "Jahmyr Gibbs",
           "Brock Bowers",
@@ -45,62 +54,69 @@
         "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Arben Sinanaj leads Nori Kastrati by 0.0."
+      "analysis": "Arben Sinanaj leads Nori Kastrati by 3.6."
     },
     {
       "homeOwner": "Rinor Ahmetaj",
       "awayOwner": "Ilir Asllani",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 102.8,
-        "winProbability": 0.55,
+        "score": 36.2,
+        "projectedFinal": 116.2,
+        "winProbability": 0.53,
         "yetToPlay": [
           "DJ Moore",
           "DK Metcalf",
           "Sam LaPorta",
           "Dak Prescott",
-          "Justice Hill",
           "Vikings D/ST",
           "Aaron Jones Sr.",
-          "Matthew Golden",
-          "Derrick Henry"
+          "Matthew Golden"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Derrick Henry",
+          "actual": 24.2,
+          "projected": 11.7,
+          "delta": 12.5
+        },
+        "worstStarter": {
+          "name": "Justice Hill",
+          "actual": 12.0,
+          "projected": 11.1,
+          "delta": 0.9
+        }
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 95.1,
-        "winProbability": 0.45,
+        "projectedFinal": 112.1,
+        "winProbability": 0.47,
         "yetToPlay": [
+          "Bijan Robinson",
           "George Pickens",
           "Josh Allen",
+          "Carnell Tate",
           "Chris Olave",
+          "Jalen Coker",
           "Jonah Coleman",
-          "Dalton Kincaid",
-          "Buccaneers D/ST",
-          "Quentin Johnston",
-          "Xavier Restrepo",
-          "Tyrone Tracy Jr."
+          "Seahawks D/ST",
+          "Dalton Kincaid"
         ],
         "worstMistake": null,
         "bestStarter": null,
         "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Rinor Ahmetaj leads Ilir Asllani by 0.0."
+      "analysis": "Rinor Ahmetaj leads Ilir Asllani by 36.2."
     },
     {
       "homeOwner": "Flamur Muriqi",
       "awayOwner": "Faton Muriqi",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 94.6,
-        "winProbability": 0.43,
+        "score": 14.1,
+        "projectedFinal": 97.0,
+        "winProbability": 0.44,
         "yetToPlay": [
           "CeeDee Lamb",
-          "Tee Higgins",
           "Emeka Egbuka",
           "Jonathon Brooks",
           "Jordan Mason",
@@ -110,13 +126,23 @@
           "Pat Bryant"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Tee Higgins",
+          "actual": 14.1,
+          "projected": 11.7,
+          "delta": 2.4
+        },
+        "worstStarter": {
+          "name": "Tee Higgins",
+          "actual": 14.1,
+          "projected": 11.7,
+          "delta": 2.4
+        }
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 107.3,
-        "winProbability": 0.57,
+        "projectedFinal": 107.4,
+        "winProbability": 0.56,
         "yetToPlay": [
           "James Cook III",
           "Drake London",
@@ -133,15 +159,15 @@
         "worstStarter": null
       },
       "familyName": "Muriqi",
-      "analysis": "Flamur Muriqi leads Faton Muriqi by 0.0."
+      "analysis": "Flamur Muriqi leads Faton Muriqi by 14.1."
     },
     {
       "homeOwner": "Jetmir Asllani / Peter Mardjonovic",
       "awayOwner": "Rilind Ahmetaj",
       "home": {
         "score": 0.0,
-        "projectedFinal": 106.3,
-        "winProbability": 0.71,
+        "projectedFinal": 106.4,
+        "winProbability": 0.52,
         "yetToPlay": [
           "Omarion Hampton",
           "Kenneth Walker III",
@@ -159,10 +185,13 @@
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 71.9,
-        "winProbability": 0.29,
+        "projectedFinal": 103.3,
+        "winProbability": 0.48,
         "yetToPlay": [
           "Ashton Jeanty",
+          "DeVonta Smith",
+          "Harold Fannin Jr.",
+          "Denzel Boston",
           "Amon-Ra St. Brown",
           "Bhayshul Tuten",
           "Sean Tucker",
@@ -179,68 +208,94 @@
       "homeOwner": "Veton Gjonbalaj",
       "awayOwner": "Ben Vucetaj",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 120.4,
-        "winProbability": 0.67,
+        "score": 42.5,
+        "projectedFinal": 149.3,
+        "winProbability": 0.81,
         "yetToPlay": [
-          "Ja'Marr Chase",
           "Malik Nabers",
-          "Travis Etienne Jr.",
           "Mike Evans",
           "Josh Jacobs",
           "Tony Pollard",
+          "Zach Charbonnet",
           "Broncos D/ST",
           "Brock Purdy",
           "T.J. Hockenson"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Ja'Marr Chase",
+          "actual": 42.5,
+          "projected": 17.3,
+          "delta": 25.2
+        },
+        "worstStarter": {
+          "name": "Ja'Marr Chase",
+          "actual": 42.5,
+          "projected": 17.3,
+          "delta": 25.2
+        }
       },
       "away": {
-        "score": 0.0,
-        "projectedFinal": 89.4,
-        "winProbability": 0.33,
+        "score": 37.6,
+        "projectedFinal": 98.6,
+        "winProbability": 0.19,
         "yetToPlay": [
           "Ladd McConkey",
-          "Joe Burrow",
           "KC Concepcion",
           "Quinshon Judkins",
           "Justin Jefferson",
-          "Samaje Perine",
           "Giants D/ST",
           "Jacory Croskey-Merritt",
           "Dalton Schultz"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Joe Burrow",
+          "actual": 32.6,
+          "projected": 20.5,
+          "delta": 12.1
+        },
+        "worstStarter": {
+          "name": "Samaje Perine",
+          "actual": 5.0,
+          "projected": 8.0,
+          "delta": -3.0
+        }
       },
       "familyName": null,
-      "analysis": "Veton Gjonbalaj leads Ben Vucetaj by 0.0."
+      "analysis": "Veton Gjonbalaj leads Ben Vucetaj by 4.9."
     },
     {
       "homeOwner": "Adam Vilajeti",
       "awayOwner": "Rob Ricigliano",
       "home": {
-        "score": 0.0,
-        "projectedFinal": 65.5,
-        "winProbability": 0.4,
+        "score": 19.4,
+        "projectedFinal": 73.4,
+        "winProbability": 0.65,
         "yetToPlay": [
-          "Zay Flowers",
           "George Kittle",
           "Patrick Mahomes",
           "Tetairoa McMillan",
           "Rhamondre Stevenson"
         ],
         "worstMistake": null,
-        "bestStarter": null,
-        "worstStarter": null
+        "bestStarter": {
+          "name": "Zay Flowers",
+          "actual": 19.4,
+          "projected": 12.1,
+          "delta": 7.3
+        },
+        "worstStarter": {
+          "name": "Zay Flowers",
+          "actual": 19.4,
+          "projected": 12.1,
+          "delta": 7.3
+        }
       },
       "away": {
         "score": 0.0,
-        "projectedFinal": 77.6,
-        "winProbability": 0.6,
+        "projectedFinal": 58.1,
+        "winProbability": 0.35,
         "yetToPlay": [
           "Christian McCaffrey",
           "Rashee Rice",
@@ -257,7 +312,7 @@
         "worstStarter": null
       },
       "familyName": null,
-      "analysis": "Adam Vilajeti leads Rob Ricigliano by 0.0."
+      "analysis": "Adam Vilajeti leads Rob Ricigliano by 19.4."
     }
   ],
   "recentLines": [
